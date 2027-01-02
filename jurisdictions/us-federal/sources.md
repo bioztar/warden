@@ -103,6 +103,25 @@ the Federal Register and US Code are the official publications. US Code sections
 | https://www.govinfo.gov/content/pkg/BILLS-119hr1520enr/html/BILLS-119hr1520enr.htm | Extension to 19 March 2027 (enrolled text) |
 | https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/ | Signed 12 December 2026 |
 
+## Federal procurement
+
+| URL | What it supports |
+|---|---|
+| https://www.govinfo.gov/link/uscode/44/3554 | FISMA agency duties, major incident notice |
+| https://www.govinfo.gov/link/uscode/44/3607 | FedRAMP definitions |
+| https://www.govinfo.gov/link/uscode/44/3614 | Repeal date of the FedRAMP sections |
+| https://www.fedramp.gov/2026/timeline/ | Consolidated Rules for 2026 dates |
+| https://www.fedramp.gov/2026/authority/law/ | FedRAMP sunset |
+| https://www.ecfr.gov/current/title-32/part-170 | CMMC program rule |
+| https://www.ecfr.gov/current/title-48/part-204 | DFARS CMMC procedures |
+| https://www.ecfr.gov/current/title-48/part-252 | DFARS clauses 252.204-7012 and -7021 |
+| https://www.sba.gov/article/2026/07/13/sba-commends-us-department-wars-suspension-cmmc-phase-ii-small-defense-contractors | CMMC Phase II suspension |
+| https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf | CSF 2.0 |
+| https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf | SP 800-53 Revision 5 |
+| https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-171r3.pdf | SP 800-171 Revision 3 |
+| https://www.whitehouse.gov/wp-content/uploads/2026/01/M-26-05-Adopting-a-Risk-based-Approach-to-Software-and-Hardware-Security.pdf | Attestation memos rescinded |
+| https://www.federalregister.gov/documents/2026/06/23/2026-12559 | Proposed FAR part 40 and CUI rule |
+
 ## Data transfers, foreign access and surveillance
 
 | URL | What it supports |
