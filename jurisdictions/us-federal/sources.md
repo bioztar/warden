@@ -59,6 +59,7 @@ latest annual edition govinfo served (2024; 2025 for the title 6 sections).
 | https://www.ecfr.gov/current/title-12/part-304 | FDIC incident notice |
 | https://www.ecfr.gov/current/title-12/part-748 | NCUA cyber incident report |
 | https://www.govinfo.gov/link/uscode/15/1681b | FCRA permissible purposes |
+| https://www.govinfo.gov/content/pkg/PLAW-119publ36/html/PLAW-119publ36.htm | Mortgage trigger lead restriction |
 | https://www.govinfo.gov/link/uscode/15/1681i | Reinvestigation |
 | https://www.govinfo.gov/link/uscode/15/1681m | Adverse action |
 | https://www.govinfo.gov/link/uscode/15/1681n | Willful violation liability |

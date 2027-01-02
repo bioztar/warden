@@ -111,6 +111,12 @@ Overview: [index.md](index.md).
     state laws touching broad areas of credit reporting.
   - **From 1 January 2027** the maximum charge for a file disclosure is **$16.50**
     (91 FR 80835).
+  - **Mortgage "trigger leads":** the Homebuyers Privacy Protection Act (Public Law 119-36,
+    approved 5 September 2025) applies 180 days after approval (4 March 2026). A consumer
+    reporting agency may not pass a prescreened report to another person because of a residential
+    mortgage enquiry unless it is a firm offer of credit or insurance and that person has the
+    consumer's authorisation, originated or services the consumer's current mortgage, or is a
+    bank or credit union holding the consumer's account (15 U.S.C. 1681b(c)(4)).
 - **For a software product:** log who pulled which report and for what purpose; build the adverse
   action notice into decision flows; give disputes a 30-day timer.
 - **Source:** [15 U.S.C. 1681b](https://www.govinfo.gov/link/uscode/15/1681b),
