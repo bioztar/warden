@@ -42,7 +42,7 @@ as to residents. Sections are in the Code of Virginia.
 - **Dates:** in force; no pending start dates found.
 - **Penalties:** Attorney General only; 30-day cure; then up to $7,500 per violation and
   costs; no private right of action (§59.1-584).
-- **Authority:** [Office of the Attorney General](https://www.oag.state.va.us/).
+- **Authority:** Office of the Attorney General (§59.1-584(A)).
 - **For a software product:** rights queue with appeal; opt-in gate for sensitive data;
   remove precise location from anything that is sold; under-13 handling; assessment files
   that can be produced on demand.

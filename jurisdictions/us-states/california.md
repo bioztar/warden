@@ -47,8 +47,8 @@ Section numbers are Civil Code unless marked "Regs" (Cal. Code Regs. tit. 11).
   (§1798.199.90). **Private right of action only for data breaches** caused by a failure of
   reasonable security: **$114 to $855** per consumer per incident or actual damages
   (§1798.150), after 30 days' written notice for statutory damages (§1798.150(b)).
-- **Authority:** California Privacy Protection Agency ([cppa.ca.gov](https://cppa.ca.gov/))
-  and the Attorney General.
+- **Authority:** California Privacy Protection Agency
+  ([rulemaking page](https://cppa.ca.gov/regulations/)) and the Attorney General.
 - **For a software product:** a rights-request queue with confirmation and deadline timers;
   two footer links or a combined choices page; server-side handling of `Sec-GPC` style
   signals that also updates the stored profile; an on-screen "Opt-Out Request Honored"
