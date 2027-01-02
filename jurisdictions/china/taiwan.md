@@ -12,13 +12,21 @@ dollars.
 - **Scope:** government and non-government bodies that collect, process or use personal data.
 - **Duties (non-government):** specific purpose and a legal basis such as law, contract,
   consent or public interest (art. 19); notice (arts. 8–9); use within the purpose, and stop
-  marketing on objection (art. 20); access and correction decided within 15 and 30 days, each
-  extendable once by the same period (art. 13); when a violation of the Act leads to data
-  being stolen, leaked or altered, notify individuals after checking the facts (art. 12); appropriate security measures (art. 27); sector authorities may restrict
-  transfers abroad (art. 21).
+  marketing on objection, offering the opt-out at first marketing (art. 20); access requests
+  decided within 15 days and correction or deletion requests within 30, extendable by no more
+  than the same period again (art. 13); when a violation of the Act leads to data being stolen,
+  leaked or altered, notify individuals after checking the facts (art. 12); appropriate security
+  measures (art. 27); sector authorities may restrict transfers abroad (art. 21).
+- **Sensitive data (art. 6):** medical records, medical care, genetics, sex life, health
+  examinations and criminal records may not be collected, processed or used unless an exception
+  applies: express statutory provision; a legal duty or official function, with security
+  measures; data the person made public or otherwise lawfully public; de-identified statistics
+  or research by public bodies or academic institutions for medical, health or crime-prevention
+  purposes; or the person's written consent within the limits the article sets.
 - **Penalties:** NT$50,000–500,000 for unlawful processing (art. 47); security failures
-  NT$20,000–2 million, or NT$150,000–15 million for serious or uncorrected cases (art. 48);
-  the representative can be fined too (art. 50). Damages of NT$500–20,000 per person per event
+  NT$20,000–2 million, or NT$150,000–15 million for serious or uncorrected cases, and failures
+  of notice, rights handling or breach notification NT$20,000–200,000 if not corrected
+  (art. 48); the representative can be fined too (art. 50). Damages of NT$500–20,000 per person per event
   where loss is hard to prove, capped at NT$200 million per cause unless the benefit involved is
   higher (arts. 28–29). Criminal offences (art. 41).
 - **For a software product:** notice at collection, marketing opt-out, breach notice, a written
@@ -33,6 +41,10 @@ dollars.
 - Security duty moves to art. 20-1; art. 27 is deleted; the Commission may restrict transfers
   (art. 21) and inspect (art. 22).
 - Fines restated, including NT$20,000–200,000 for notice and reporting failures (art. 48).
+- For six years after the Commission is established, non-government bodies within a scope the
+  Executive Yuan announces stay supervised by their sector or local authorities (art. 51-1).
+- **For a software product:** plan a Commission breach report and an incident record now; the
+  thresholds and deadlines come in rules the Commission still has to make.
 - **Source:** [amended Act](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021) ·
   [preparatory office notice](https://www.pdpc.gov.tw/News_Content/20/1010/)
 
