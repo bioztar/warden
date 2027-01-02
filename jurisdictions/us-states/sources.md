@@ -81,6 +81,15 @@ Official pages. Every row below was opened on **2 January 2027** and is in **Eng
 | https://www.nysenate.gov/legislation/laws/GBS/1501 | SAFE for Kids Act (also 1500, 1502, 1508) and its effective date |
 | https://www.nysenate.gov/legislation/bills/2025/S929 | Veto of the health information privacy bill |
 
+## Washington
+
+| URL | What it proves |
+|---|---|
+| https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true | My Health My Data Act |
+| https://app.leg.wa.gov/RCW/default.aspx?cite=19.255&full=true | Breach notification |
+| https://app.leg.wa.gov/RCW/default.aspx?cite=19.86.090 | Private action and treble cap |
+| https://app.leg.wa.gov/RCW/default.aspx?cite=19.86.140 | Civil penalties |
+
 ## Pages that refused or did not answer
 
 Nothing was worked around. Each is a lead for the next check.
