@@ -5,13 +5,13 @@
 
 Virginia's Consumer Data Protection Act is the model most later state laws copied. Since 1 July
 2026 it also bans selling precise geolocation data. A social-media rule for under-16s sits in
-the same chapter and is the subject of litigation. Breaches go to the Attorney General as well
+the same chapter and is preliminarily enjoined ([children.md](children.md)). Breaches go to the Attorney General as well
 as to residents. Sections are in the Code of Virginia.
 
 | Instrument | Type | Status | Key date | Who it binds | Official text |
 |---|---|---|---|---|---|
 | Consumer Data Protection Act, §59.1-575 ff. | Statute | **In force** | 1 Jan 2023; geolocation ban 1 Jul 2026 | Controllers and processors over a threshold | [Chapter 53](https://law.lis.virginia.gov/vacodefull/title59.1/chapter53/) |
-| Social media and minors, §59.1-577.1 | Statute | See [children.md](children.md) | Added 2025 | Social media platforms | [Chapter 53](https://law.lis.virginia.gov/vacodefull/title59.1/chapter53/) |
+| Social media and minors, §59.1-577.1 | Statute | **Blocked, repealed or lapsed** (preliminary injunction, see [children.md](children.md)) | Added 2025 | Social media platforms | [Chapter 53](https://law.lis.virginia.gov/vacodefull/title59.1/chapter53/) |
 | Breach notification, §18.2-186.6 | Statute | **In force** | — | Holders of residents' personal information | [§18.2-186.6](https://law.lis.virginia.gov/vacode/title18.2/chapter6/section18.2-186.6/) |
 
 ## Consumer Data Protection Act

@@ -13,7 +13,7 @@ minors socialise. All sections are in the Business & Commerce Code.
 | Texas Data Privacy and Security Act, ch. 541 | Statute | **In force** | 1 Jul 2024 | Non-small businesses processing or selling personal data | [ch. 541](https://tcss.legis.texas.gov/resources/BC/htm/BC.541.htm) |
 | Biometric identifiers, §503.001 | Statute | **In force** | Amended 1 Jan 2026 | Anyone capturing biometrics for a commercial purpose | [ch. 503](https://tcss.legis.texas.gov/resources/BC/htm/BC.503.htm) |
 | Breach notice and data security, ch. 521 | Statute | **In force** | — | Businesses holding sensitive personal information | [ch. 521](https://tcss.legis.texas.gov/resources/BC/htm/BC.521.htm) |
-| Use of digital services by minors (SCOPE), ch. 509 | Statute | **In force**; check litigation in [children.md](children.md) | 1 Sep 2024 | Social-interaction services | [ch. 509](https://tcss.legis.texas.gov/resources/BC/htm/BC.509.htm) |
+| Use of digital services by minors (SCOPE), ch. 509 | Statute | **In force**; parts reported blocked, see [children.md](children.md) | 1 Sep 2024 | Social-interaction services | [ch. 509](https://tcss.legis.texas.gov/resources/BC/htm/BC.509.htm) |
 | Data brokers, ch. 510 | Statute | **In force** | Amended 1 Sep 2025 | Data brokers over a threshold | [ch. 510](https://tcss.legis.texas.gov/resources/BC/htm/BC.510.htm) |
 
 ## Texas Data Privacy and Security Act (ch. 541)
@@ -99,8 +99,9 @@ minors socialise. All sections are in the Business & Commerce Code.
 
 ## Could not verify
 
-- `VERIFY:` the Texas App Store Accountability Act text and its court status; see
+- The App Store Accountability Act (S.B. 2420) and its court status are in
   [children.md](children.md).
+- `VERIFY:` which parts of ch. 509 the district court's 2024 injunction covers.
 - Law on AI (H.B. 149, "TRAIGA") is covered in [EU-AI-Act](https://github.com/bioztar/EU-AI-Act).
 
 ## Check next

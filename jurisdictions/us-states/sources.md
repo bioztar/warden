@@ -101,6 +101,25 @@ Official pages. Every row below was opened on **2 January 2027** and is in **Eng
 | https://www.govinfo.gov/content/pkg/USCOURTS-ilnd-1_19-cv-01306/pdf/USCOURTS-ilnd-1_19-cv-01306-0.pdf | §15(d)-(e) text |
 | https://www.govinfo.gov/content/pkg/USCOURTS-ilsd-3_23-cv-02964/pdf/USCOURTS-ilsd-3_23-cv-02964-0.pdf | §25(e) exception |
 
+## Children and age-design laws
+
+| URL | What it proves |
+|---|---|
+| https://cdn.ca9.uscourts.gov/datastore/opinions/2026/03/12/25-2366.pdf | California Age-Appropriate Design Code status |
+| https://cdn.ca9.uscourts.gov/datastore/opinions/2025/09/09/25-146.pdf | California SB 976 status |
+| https://oag.ca.gov/system/files/attachments/press-docs/order-denying-motions-preliminary-injunction-signed-judge-edward-j-davila-12302026.pdf | AB 1709, age signal act |
+| https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-critical-early-wins-defending-social-media-safety | AB 56 and AB 1709 start |
+| https://www.gov.ca.gov/2025/10/13/governor-newsom-signs-bills-to-further-strengthen-californias-leadership-in-protecting-children-online/ | AB 56, AB 1043 signed |
+| https://www.gov.ca.gov/2026/09/10/governor-newsom-signs-the-strongest-child-safety-chatbot-and-social-media-laws-in-the-nation/ | AB 1709, AB 1856 signed |
+| https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT063/ACT063%20As%20Enacted.pdf | Vermont design code |
+| https://www.ca5.uscourts.gov/opinions/pub/25/25-51073-CV0.pdf | Texas app store act stay |
+| https://www.supremecourt.gov/docket/docketfiles/html/public/25a1389.html | Application to vacate stay denied |
+| https://media.ca11.uscourts.gov/opinions/pub/files/202511881.pdf | Florida HB 3 |
+| https://www.ca4.uscourts.gov/cal/internetcalOct272026.pdf | Virginia appeal pending |
+| https://www.govinfo.gov/content/pkg/USCOURTS-mdd-1_25-cv-00322/pdf/USCOURTS-mdd-1_25-cv-00322-0.pdf | Maryland Kids Code |
+| https://www.govinfo.gov/content/pkg/USCOURTS-ca6-25-05660/pdf/USCOURTS-ca6-25-05660-0.pdf | Tennessee minors law |
+| https://governor.nebraska.gov/gov-pillens-bill-protect-kids-online-passes | Nebraska design code passage |
+
 ## Pages that refused or did not answer
 
 Nothing was worked around. Each is a lead for the next check.
