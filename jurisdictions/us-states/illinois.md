@@ -3,8 +3,8 @@
 
 ## In short
 
-The Biometric Information Privacy Act (BIPA) is the strictest biometric law for software
-teams: written notice and a signed release before collection, a public retention policy, no
+The Biometric Information Privacy Act (BIPA) carries the most litigation risk for software
+teams among the biometric rules in this folder: written notice and a signed release before collection, a public retention policy, no
 profit from the data, and a private right of action with fixed damages. A 2024 amendment limits
 repeat collections to one recovery, and a federal appeals court has applied it to pending cases.
 The legislature's website did not answer, so the statute wording below is taken from court

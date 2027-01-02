@@ -3,7 +3,8 @@
 
 ## In short
 
-Washington has no comprehensive privacy act. Its My Health My Data Act reaches far beyond
+`ASSUMED:` Washington has no comprehensive privacy act (none was found). Its My Health My
+Data Act reaches far beyond
 health companies: any app or site that handles data identifying or inferring a person's health
 needs consent, a separate health-privacy policy and a deletion process. Consumers can sue.
 Breaches must be notified within 30 days.

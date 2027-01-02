@@ -3,7 +3,7 @@
 
 ## In short
 
-New York has no comprehensive privacy act. It binds software companies through the SHIELD Act
+`ASSUMED:` New York has no comprehensive privacy act (none was found). It binds software companies through the SHIELD Act
 (security and breach notice), the Child Data Protection Act, and, for DFS-licensed financial
 firms and their vendors, the Part 500 cybersecurity regulation. The SAFE for Kids Act on
 addictive feeds starts on **25 January 2027**. A health-information privacy bill was vetoed in

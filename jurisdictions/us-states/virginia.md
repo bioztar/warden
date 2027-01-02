@@ -3,8 +3,8 @@
 
 ## In short
 
-Virginia's Consumer Data Protection Act is the model most later state laws copied. Since 1 July
-2026 it also bans selling precise geolocation data. A social-media rule for under-16s sits in
+Virginia's Consumer Data Protection Act is a controller-and-processor law enforced only by the
+Attorney General. It also bans selling precise geolocation data. A social-media rule for under-16s sits in
 the same chapter and is preliminarily enjoined ([children.md](children.md)). Breaches go to the Attorney General as well
 as to residents. Sections are in the Code of Virginia.
 
@@ -29,8 +29,8 @@ as to residents. Sections are in the Code of Virginia.
     answered in 60 days (§59.1-577(B)-(C)).
   - Controller: minimise, limit purposes, secure, do not discriminate, **consent for
     sensitive data**, and **do not sell precise geolocation data** (§59.1-578(A)(1)-(6);
-    the ban took effect on 1 July 2026, the default date under §1-214 for the 2026 act,
-    c. 820).
+    `ASSUMED:` the ban took effect on 1 July 2026, the default date under §1-214 for the
+    amending act, 2026 c. 820, whose own text was not opened).
   - Controller: no targeted advertising, sale or significant profiling of a known child's
     data, and no unnecessary processing, without parental consent under COPPA
     (§59.1-578(F)).

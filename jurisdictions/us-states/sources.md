@@ -130,6 +130,14 @@ Official pages. Every row below was opened on **2 January 2027** and is in **Eng
 | https://legislature.vermont.gov/statutes/section/09/062/02447 | Vermont security duty |
 | https://legislature.vermont.gov/statutes/section/09/062/02435 | Vermont breach notice |
 
+## Added in the second pass
+
+| URL | What it proves |
+|---|---|
+| https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4701&enactments=false | Maryland definitions, including sensitive data |
+| https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=58308 | Kentucky smart-TV definitions from 1 Jul 2027 |
+| https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=58309 | Kentucky consent duty from 1 Jul 2027 |
+
 ## Breach notification
 
 | URL | What it proves |

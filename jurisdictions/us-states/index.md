@@ -4,7 +4,8 @@
 ## In short
 
 There is no single US state standard. A company selling nationwide meets a patchwork of
-comprehensive privacy acts (most modelled on Virginia's; California differs), breach laws in
+comprehensive privacy acts (many share Virginia's controller-and-processor structure;
+California differs), breach laws in
 the states where affected people live, and targeted laws on biometrics, health data, children
 and data brokers. Start with California, the [comparison table](comparison.md) and the breach
 clocks. Several laws began on 1 January 2027; others are blocked in court. This is a summary
