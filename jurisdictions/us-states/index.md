@@ -31,7 +31,8 @@ for software teams, not legal advice. Federal law is outside this folder.
   ([comparison](comparison.md)).
 - **Delaware's** amended privacy act applies: lower thresholds and stricter sensitive-data
   rules (6 Del. C. ch. 12D).
-- **California:** higher revenue threshold and fines; ADMT duties due; browser opt-out
+- **California:** SB 923 update to the CCPA (deletion and request methods); AB 1043 age
+  signals; higher revenue threshold and fines; ADMT duties due; browser opt-out
   signal (§1798.136); first cybersecurity-audit period for businesses with revenue above
   $100M ([california.md](california.md)); AB 1709 and AB 56 for minors
   ([children.md](children.md)).
@@ -49,7 +50,7 @@ for software teams, not legal advice. Federal law is outside this folder.
 | 31 Jan 2027 | California data-broker registration |
 | 15 Apr 2027 | New York DFS annual certification |
 | 1 May 2027 | Alabama privacy act |
-| 1 Jul 2027 | Kentucky smart-TV changes |
+| 1 Jul 2027 | Kentucky smart-TV changes; Minnesota addictive social media rules |
 | 31 Dec 2027 | California risk assessments for older processing |
 | 1 Jan 2028 | Vermont privacy act |
 | 1 Apr 2028 | California first risk-assessment filings and first audit reports |
@@ -69,6 +70,8 @@ for software teams, not legal advice. Federal law is outside this folder.
 
 - `VERIFY:` New Hampshire, New Jersey, Tennessee, Indiana and Rhode Island comprehensive acts:
   official text refused access, did not answer or rendered only with scripts.
+- `VERIFY:` a third-party tracker reports a New Hampshire children's-data restriction
+  starting 1 January 2027; not confirmed on an official page.
 - `VERIFY:` Colorado's codified statute; California code sections outside the agency PDFs;
   the Illinois compiled statute; Oregon's statute (agency pages used).
 - See the "Could not verify" section of each file and [sources.md](sources.md).

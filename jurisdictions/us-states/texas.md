@@ -13,13 +13,14 @@ minors socialise. All sections are in the Business & Commerce Code.
 | Texas Data Privacy and Security Act, ch. 541 | Statute | **In force** | 1 Jul 2024 | Non-small businesses processing or selling personal data | [ch. 541](https://tcss.legis.texas.gov/resources/BC/htm/BC.541.htm) |
 | Biometric identifiers, §503.001 | Statute | **In force** | Amended 1 Jan 2026 | Anyone capturing biometrics for a commercial purpose | [ch. 503](https://tcss.legis.texas.gov/resources/BC/htm/BC.503.htm) |
 | Breach notice and data security, ch. 521 | Statute | **In force** | — | Businesses holding sensitive personal information | [ch. 521](https://tcss.legis.texas.gov/resources/BC/htm/BC.521.htm) |
-| Use of digital services by minors (SCOPE), ch. 509 | Statute | **In force**; parts reported blocked, see [children.md](children.md) | 1 Sep 2024 | Social-interaction services | [ch. 509](https://tcss.legis.texas.gov/resources/BC/htm/BC.509.htm) |
+| Use of digital services by minors (SCOPE), ch. 509 | Statute | **In force**; §§509.053 and 509.056(1) enjoined, see [children.md](children.md) | 1 Sep 2024 | Social-interaction services | [ch. 509](https://tcss.legis.texas.gov/resources/BC/htm/BC.509.htm) |
 | Data brokers, ch. 510 | Statute | **In force** | Amended 1 Sep 2025 | Data brokers over a threshold | [ch. 510](https://tcss.legis.texas.gov/resources/BC/htm/BC.510.htm) |
 
 ## Texas Data Privacy and Security Act (ch. 541)
 
 - **Status:** In force since 1 July 2024; the authorised-agent signal part since 1 January
-  2025 ([H.B. 4](https://capitol.texas.gov/tlodocs/88R/billtext/html/HB00004F.htm)).
+  2025 ([H.B. 4](https://capitol.texas.gov/tlodocs/88R/billtext/html/HB00004F.htm)). H.B. 149
+  (2025) §3 amended processor duties in §541.104 from 1 January 2026.
 - **Scope:** a person doing business in Texas or producing something Texans consume, that
   processes or sells personal data and is not a small business as the US Small Business
   Administration defines it (§541.002(a)). Exempt: state bodies, GLBA financial
@@ -101,7 +102,8 @@ minors socialise. All sections are in the Business & Commerce Code.
 
 - The App Store Accountability Act (S.B. 2420) and its court status are in
   [children.md](children.md).
-- `VERIFY:` which parts of ch. 509 the district court's 2024 injunction covers.
+- §§509.053 and 509.056(1) are preliminarily enjoined ([children.md](children.md)).
+  `VERIFY:` the second suit against ch. 509 and both appeals.
 - Law on AI (H.B. 149, "TRAIGA") is covered in [EU-AI-Act](https://github.com/bioztar/EU-AI-Act).
 
 ## Check next

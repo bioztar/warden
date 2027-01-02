@@ -55,6 +55,19 @@ Section numbers are Civil Code unless marked "Regs" (Cal. Code Regs. tit. 11).
   state; sensitive-data flags that can restrict use; service-provider contracts that forward
   deletions.
 
+## SB 923 (2026 amendment)
+
+- The agency's statute text effective 1 January 2027 is labelled the SB 923 update. The
+  agency described the bill as widening deletion to all personal information whatever its
+  source and requiring online businesses to offer more request methods, such as a web form
+  ([CPPA update](https://cppa.ca.gov/meetings/materials/20260806_07_12_1791b7.pdf), written
+  before passage).
+- The text now reads: deletion covers information "collected from or about the consumer"
+  (§1798.105(a)); an online-only business with a direct relationship must provide an email
+  address **and** an online method such as a web form or portal (§1798.130(a)(1)).
+- `ASSUMED:` those two points are the SB 923 changes; the chaptered bill was not opened.
+- **For a software product:** delete data obtained from third parties too; add a web form.
+
 ## Automated decisions, risk assessments, cybersecurity audits (Regs)
 
 - **ADMT for significant decisions** (Regs Art. 11, §7200 ff.): compliance by **1 January
@@ -124,7 +137,7 @@ Section numbers are Civil Code unless marked "Regs" (Cal. Code Regs. tit. 11).
   SB 446 (2025): [leginfo.legislature.ca.gov](https://leginfo.legislature.ca.gov/) returned
   403. The [Attorney General page](https://oag.ca.gov/privacy/databreach/reporting) confirms
   only the sample-copy filing when more than 500 residents are notified.
-- `VERIFY:` §1798.99.84 and other code sections published only on leginfo.
+- `VERIFY:` code sections outside the agency's PDFs, which are published only on leginfo.
 
 ## Check next
 

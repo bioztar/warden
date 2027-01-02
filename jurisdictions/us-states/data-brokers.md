@@ -15,7 +15,7 @@ broker laws that were not checked.
 | Connecticut, P.A. 26-64 §§1-10 | **In force** from 1 Oct 2026; no unregistered sale from 1 Jan 2027 (§2(a)) | Expires each 31 Dec (§2(b)) | $2,500 (§2(b)) | State to build by 1 Jul 2028; brokers use it from 1 Oct 2028, every 45 days (§5) | Up to $200 a day per violation (§6) | [P.A. 26-64](https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00064-R00SB-00004-PA.PDF) |
 | Oregon | **In force** since 1 Jan 2024 | Before collecting, selling or licensing; renewed yearly | $600 | None found | `VERIFY:` | [DFR registry page](https://dfr.oregon.gov/business/licensing/data-broker-registry/pages/index.aspx) |
 | Texas, Bus. & Com. Code ch. 510 | **In force** | Secretary of State (§510.005) | $300 | None | $100 a day plus unpaid fees, capped $10,000 in 12 months (§510.008) | [ch. 510](https://tcss.legis.texas.gov/resources/BC/htm/BC.510.htm) |
-| Vermont, 9 V.S.A. §§2430, 2446, 2447 | **In force**; new registration rules from 1 Jan 2027 | Within 30 days of becoming a broker, then by 1 Jul each year | $900 plus a $20,000 bond | None found | $200 a day plus fees and costs; $25,000 for materially incorrect information | [§2446](https://legislature.vermont.gov/statutes/section/09/062/02446) |
+| Vermont, 9 V.S.A. §§2430, 2446, 2447 | **In force**; new registration rules from 1 Jan 2027 | Within 30 days of becoming a broker, then by 1 Jul each year | $900 plus a $20,000 bond | None in §§2430, 2436, 2446, 2447; registration asks whether the broker offers deletion (§2446(a)(4)) | $200 a day plus fees and costs; $25,000 for materially incorrect information | [§2446](https://legislature.vermont.gov/statutes/section/09/062/02446) |
 
 ## Who is a data broker
 
@@ -40,6 +40,10 @@ broker laws that were not checked.
   controls (§2447); registration must state whether the broker collects listed sensitive
   categories, whether it sold or shared data with foreign actors, government, law enforcement
   or developers of generative AI, and give an opt-out web page (§2446(a)(4)).
+- **Vermont breach notice, from 1 January 2027**
+  ([§2436](https://legislature.vermont.gov/statutes/section/09/062/02436)): a data broker
+  notifies consumers of a breach of brokered data within 45 days, and gives the Attorney
+  General a preliminary description within 14 business days.
 - **Texas:** website notice and a security programme (§§510.004, 510.007).
 
 ## For a software product

@@ -43,9 +43,9 @@ opinions that quote it.
 - **How violations are counted:** the Illinois Supreme Court held that a claim accrues with
   every scan or transmission (*Cothron v. White Castle*, 2023, as
   [described by the Seventh Circuit](https://www.govinfo.gov/content/pkg/USCOURTS-ca7-25-02185/pdf/USCOURTS-ca7-25-02185-0.pdf)).
-  Public Act 103-0769, effective 2 August 2024, makes repeated collection or disclosure of the
-  same data by the same method (and, for disclosure, to the same recipient) one violation with
-  at most one recovery (§20(b)-(c), same opinion).
+  Public Act 103-0769, effective 2 August 2024, makes repeated collection from the same person
+  by the same method one violation with at most one recovery, with parallel wording for
+  repeated disclosure (§20(b)-(c), same opinion).
 - **Retroactivity:** on 1 April 2026 the Seventh Circuit held that the amendment applies to
   pending cases (No. 25-2185). That is a federal court's reading of state law; no Illinois
   Supreme Court ruling on it was found.

@@ -134,6 +134,10 @@ Official pages. Every row below was opened on **2 January 2027** and is in **Eng
 
 | URL | What it proves |
 |---|---|
+| https://www.govinfo.gov/content/pkg/USCOURTS-txwd-1_24-cv-00849/pdf/USCOURTS-txwd-1_24-cv-00849-0.pdf | Texas SCOPE Act partial injunction |
+| https://cppa.ca.gov/meetings/materials/20251107_item_2_legis_update_and_agency_prop.pdf | AB 1043 signed, effective 1 Jan 2027 |
+| https://cppa.ca.gov/meetings/materials/20260806_07_12_1791b7.pdf | SB 923 description before passage |
+| https://legislature.vermont.gov/statutes/section/09/062/02436 | Vermont data-broker breach notice |
 | https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4701&enactments=false | Maryland definitions, including sensitive data |
 | https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=58308 | Kentucky smart-TV definitions from 1 Jul 2027 |
 | https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=58309 | Kentucky consent duty from 1 Jul 2027 |
