@@ -180,7 +180,7 @@ Overview: [index.md](index.md).
   (42 U.S.C. 300jj-52(b)(2)(A), as adjusted in 45 CFR 102.3). Providers face disincentives instead
   (300jj-52(b)(2)(B)).
 - **Pending:** deregulatory changes were **Proposed** on 29 December 2025 (FR 2025-23896); the
-  same day the remaining unfinalised HTI-2 proposals were proposed for withdrawal (2025-23890).
+  same day the remaining unfinalised HTI-2 proposals were withdrawn (2025-23890).
 - **For a software product:** if you sell certified health IT or run an exchange, do not throttle,
   paywall or withhold exports without a documented exception.
 - **Source:** [45 CFR 171](https://www.ecfr.gov/current/title-45/part-171),

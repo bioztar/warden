@@ -10,28 +10,48 @@ below (`ASSUMED:` none was found). State laws are outside this folder.
 
 ## Connected Vehicle Security Act of 2026 (H.R. 8730)
 
-- **Status:** **In force**. Listed by the White House as signed (notice of 30 December 2026);
-  vehicle and software prohibitions apply **from 1 January 2027**. `VERIFY:` public law number
-  and the enacted text (the enrolled bill was read).
+- **Status:** **In force**, with staged application. Listed by the White House as signed (notice
+  of 30 December 2026). `VERIFY:` public law number and enactment date; the enrolled bill was
+  read.
 - **Scope:** motor vehicles, covered software and vehicle connectivity system hardware tied to a
-  **covered country** (North Korea, China, Russia, Iran) or a **foreign entity of concern**
-  (which includes entities with more than 25% covered-country control for vehicle makers and
-  designers, 20% from 2030, among other tests).
-- **Duties (§ 4):**
-  - From 1 January 2027: no sale or import of vehicles designed or made in a covered country or by
-    a foreign entity of concern; such entities may not sell vehicles.
-  - From 1 January 2027: no covered software from those sources in vehicles of **model year 2027
-    or later**. Covered software includes applications, middleware, system software and AI models
-    for connectivity or automated driving. It excludes open source (unless modified for
-    proprietary use and not redistributed or shared) and subcomponents supplied before
-    17 March 2026 and not altered since by a foreign entity of concern.
-  - From 1 January 2030: the same for connectivity hardware.
-  - Declaration of conformity, under rules the Commerce Secretary must make.
-- **Dates:** proposed changes to 15 CFR part 791 subpart D due within 90 days of enactment, final
-  rule within one year. Prohibitions end 15 years after enactment unless renewed (§ 12).
+  **covered country** (North Korea, China, Russia, Iran) or a **foreign entity of concern**.
+  Ownership or control tests are more than 25% for software and hardware suppliers, and for
+  vehicle makers and designers until 31 December 2029, then more than 20% (§ 3(6)).
+- **Duties (§ 4(a)):**
+  - **Vehicles, on and after 1 January 2027:** a foreign entity of concern may not make, sell or
+    import motor vehicles, and nobody may sell or import a vehicle primarily designed or made in a
+    covered country or by such an entity.
+  - **Software, vehicles of model year 2027 or later:** no covered software from those sources.
+    Covered software includes applications, middleware, system software and AI models for
+    connectivity or automated driving. It excludes open source (unless modified for proprietary
+    use and not redistributed or shared) and subcomponents supplied before 17 March 2026 and not
+    altered since by a foreign entity of concern (§ 3(4)).
+  - **Connectivity hardware, on and after 1 January 2030.**
+  - A declaration of conformity before sale or import, under a process the Commerce Secretary
+    must set up (§ 4(d)).
+- **Transition and exceptions:**
+  - Software not already covered by the BIS rule below: not enforced in vehicles before model
+    year 2030. Hardware not already covered: not before model year 2032 (§ 11(c)-(d)). Battery
+    system electronics: not before model year 2032, possibly 2034 (§ 11(g)).
+  - Established US sellers, manufacturers and fleet operators (5 years): the vehicle ban does not
+    reach their vehicles before model year 2030 (including fleet vehicles and those bought under
+    contracts signed before enactment), with an annual compliance plan (§ 11(e)).
+  - Vehicles over 10,000 pounds: software, hardware and vehicle bans wait until 31 December 2032,
+    except the vehicle ban on importation (§ 11(f)).
+  - Exclusions under the BIS rule stay valid (§ 11(h)). Authorisations already issued under it
+    last until their own end date or 1 January 2030 at the latest (§ 4(b)(1)(E)), with a special
+    rule for long-established US manufacturers (§ 11(i)).
+  - Testing and evaluation by qualifying US entities or federal agencies is excepted
+    (§ 4(a)(5)). The Secretary can authorise transactions, including where only passive ownership
+    causes the problem (§ 4(b)).
+- **Dates:** by 1 January 2027 Commerce is to set up authorisation and advisory opinion
+  procedures (§ 4(b)-(c)); proposed changes to 15 CFR part 791 subpart D are due within 90 days
+  of enactment and a final rule within one year (§ 11(a)). The bans end 15 years after enactment
+  unless extended by 5-year periods (§ 12).
 - **Penalties:** at least the greater of **$1,500,000** or five times the transaction value, each
-  day of a continuing violation counted separately; a one-year cure safe harbour by regulation for
-  prompt self-disclosure.
+  day of a continuing violation counted separately. Regulations are to give a one-year cure
+  period without penalties for prompt self-disclosure; individuals unknowingly bringing in a
+  personal vehicle are excepted (§ 4(e)-(f)).
 - **Authority:** Commerce, Bureau of Industry and Security.
 - **For a software product:** if you supply vehicle software, keep a software bill of materials
   with the origin, ownership chain and supply date of each component, and give vehicle makers a
@@ -40,8 +60,8 @@ below (`ASSUMED:` none was found). State laws are outside this folder.
 
 ## BIS connected vehicle rule (15 CFR part 791, subpart D)
 
-- **Status:** **In force** since 17 March 2025 (90 FR 5360). The Act above requires it to be
-  amended; where they differ, the Act applies.
+- **Status:** **In force** since 17 March 2025 (90 FR 5360). The Act above keeps the authority to
+  administer it (§ 11(b)) and requires it to be amended to match.
 - **Scope:** vehicle connectivity system hardware and covered software from persons owned,
   controlled or directed by **China or Russia**.
 - **Duties and dates:** software prohibitions from **model year 2027** (§§ 791.303, 791.308);

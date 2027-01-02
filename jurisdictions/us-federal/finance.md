@@ -76,16 +76,17 @@ Overview: [index.md](index.md).
 
 - **Status:** **In force**.
 - **Banks:** notify the regulator as soon as possible and within **36 hours** of determining that a
-  notification incident occurred (OCC: 12 CFR 53.3; FDIC: 12 CFR 304.23). `VERIFY:` the parallel
-  Federal Reserve rule, not opened.
+  notification incident occurred (OCC: 12 CFR 53.3; FDIC: 12 CFR 304.23; Federal Reserve:
+  12 CFR 225.302).
 - **Bank service providers:** notify each affected bank customer as soon as possible when an
   incident disrupts or degrades, or is reasonably likely to, covered services for **four or more
-  hours** (12 CFR 53.4, 304.24). Scheduled, announced maintenance is excluded.
+  hours** (12 CFR 53.4, 225.303, 304.24). Scheduled, announced maintenance is excluded.
 - **Federally insured credit unions:** notify NCUA within **72 hours** of reasonably believing a
   reportable cyber incident occurred (12 CFR 748.1(c)).
 - **For a software product:** if you sell to banks, store each customer's designated incident
   contact and alert on the four-hour degradation threshold.
 - **Source:** [12 CFR 53](https://www.ecfr.gov/current/title-12/part-53),
+  [12 CFR 225](https://www.ecfr.gov/current/title-12/part-225),
   [12 CFR 304](https://www.ecfr.gov/current/title-12/part-304),
   [12 CFR 748](https://www.ecfr.gov/current/title-12/part-748)
 

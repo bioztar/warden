@@ -11,8 +11,9 @@ and bills checked). What binds a software company today depends on its data and 
 health (HIPAA), financial (GLBA and FCRA), children (COPPA), education (FERPA), video viewing
 (VPPA), calls and email (TCPA, CAN-SPAM), and for everyone the FTC Act's ban on unfair or
 deceptive practices. Foreign access to bulk sensitive data is restricted (DOJ rule, PADFA).
-From 1 January 2027 the FedRAMP 2026 rules are mandatory and connected vehicle software from
-covered countries is barred for model year 2027 onwards. HIPAA Privacy amendments start on
+From 1 January 2027 the FedRAMP 2026 rules are mandatory and the Connected Vehicle Security Act
+starts to apply: vehicles from covered countries are barred (with transition periods), and China
+or Russia linked vehicle software is barred from model year 2027. HIPAA Privacy amendments start on
 19 January 2027. CIRCIA incident reporting is still not applying, and the privacy bills in
 Congress are only proposals that lapse with the 119th Congress on 3 January 2027.
 
@@ -65,7 +66,7 @@ Congress are only proposals that lapse with the 119th Congress on 3 January 2027
 | [DFARS 252.204-7012](federal-procurement.md) | Contract clause | In force | 72-hour report | Defense contractors | [eCFR](https://www.ecfr.gov/current/title-48/part-252) |
 | [CMMC](federal-procurement.md) | Regulation | In force; Phase 2 suspended | Phase 1 10 Nov 2025 | Defense contractors | [eCFR](https://www.ecfr.gov/current/title-32/part-170) |
 | [NIST CSF 2.0, SP 800-53, 800-171](federal-procurement.md) | Framework, standard | In force, voluntary | CSF 2.0: 26 Feb 2024 | Nobody unless called up | [NIST](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf) |
-| [Connected Vehicle Security Act](connected-devices.md) | Statute | In force | Prohibitions from 1 Jan 2027 | Vehicle makers, importers, sellers, suppliers | [Enrolled bill](https://www.govinfo.gov/content/pkg/BILLS-119hr8730enr/html/BILLS-119hr8730enr.htm) |
+| [Connected Vehicle Security Act](connected-devices.md) | Statute | In force | Vehicles 1 Jan 2027; software model year 2027; hardware 2030; transition delays | Vehicle makers, importers, sellers, suppliers | [Enrolled bill](https://www.govinfo.gov/content/pkg/BILLS-119hr8730enr/html/BILLS-119hr8730enr.htm) |
 | [BIS connected vehicle rule](connected-devices.md) | Regulation | In force | Software from model year 2027 | Vehicle makers, hardware importers | [eCFR](https://www.ecfr.gov/current/title-15/part-791) |
 | [Cyber Trust Mark](connected-devices.md) | Programme | In force, voluntary | | Consumer IoT makers who opt in | [eCFR](https://www.ecfr.gov/current/title-47/part-8) |
 | [FCC Covered List](connected-devices.md) | Regulation | In force | 13 Oct 2026 rule | Equipment makers and importers | [Federal Register](https://www.federalregister.gov/documents/2026/09/11/2026-18535) |
@@ -74,7 +75,8 @@ Congress are only proposals that lapse with the 119th Congress on 3 January 2027
 
 ## Proposed or pending
 
-The 119th Congress ends on 3 January 2027, so the bills below are **Proposed** today and lapse
+The 119th Congress ends on 3 January 2027 (terms end at noon that day under the Twentieth
+Amendment), so the bills below are **Proposed** today and lapse
 tomorrow unless enacted first. None was found among signed laws.
 
 | Bill | Last recorded step |
@@ -111,9 +113,8 @@ fetched because its certificate did not verify.
 
 Open points, each marked `VERIFY:` where it arises:
 
-- Penalty amounts: Safeguards Rule route, SEC, DOJ rule inflation adjustment.
-- Federal Reserve bank notice rule.
-- CIRCIA enforcement tools; CISA 2015 coverage of 1 October to 12 November 2025.
+- Penalty amounts: Safeguards Rule route, SEC.
+- CISA 2015 coverage of 1 October to 12 November 2025.
 - FISA: whether the conditional extension has taken effect, and its public law number.
 - Data Privacy Framework: any Commission reply to the EDPB; state of the oversight board.
 - CMMC: effect of the suspension on later phases; the DFARS class deviation on Revision 2.

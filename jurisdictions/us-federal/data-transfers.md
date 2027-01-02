@@ -35,6 +35,7 @@ they bear on whether others may send data **into** the United States.
     | Personal health data | 10,000 US persons |
     | Personal financial data | 10,000 US persons |
     | Covered personal identifiers (linked identifiers such as device, advertising or account IDs) | 100,000 US persons |
+    | **Combined data:** more than one category above, or a listed identifier linked to any of the first five categories (genomic and 'omic through financial) | met when any single data type reaches the **lowest** threshold among those categories (§ 202.205(g)) |
 
   - Government-related data has **no volume threshold**: geolocation inside listed government
     areas, and sensitive data marketed as linked to government or military personnel (§ 202.222).
@@ -60,11 +61,14 @@ they bear on whether others may send data **into** the United States.
     or international agreement, CFIUS-covered investments, telecommunications, and certain drug,
     device and clinical data (subpart E).
 - **Penalties:** IEEPA. The rule states a civil maximum of the greater of $368,136 or twice the
-  transaction value; wilful violations up to $1,000,000 and 20 years (§ 202.1301). `VERIFY:` the
-  current inflation-adjusted civil figure.
+  transaction value; wilful violations up to $1,000,000 and 20 years (§ 202.1301). The
+  inflation-adjusted IEEPA figure in the Treasury guidelines is the greater of **$377,700** or
+  twice the value (31 CFR part 501, appendix A). `ASSUMED:` the same adjusted figure applies to
+  penalties under this rule.
 - **Authority:** Department of Justice, National Security Division.
 - **For a software product:**
-  - Count US persons and devices per data category over a rolling 12 months.
+  - Count US persons and devices over a rolling 12 months, per category **and** for combined
+    datasets, where the lowest threshold in the mix can govern.
   - Screen vendors, investors, employees and data buyers for ownership and residence.
   - Audit SDKs, tracking pixels and ad exchange feeds: the rule's own examples treat sending
     advertising IDs and IP addresses to covered persons as prohibited brokerage.

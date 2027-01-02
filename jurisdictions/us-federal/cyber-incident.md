@@ -39,7 +39,11 @@ outside this folder.
 - **Duties once in effect:** report covered cyber incidents within **72 hours** of reasonably
   believing one occurred (681b(a)(1)); report ransom payments within **24 hours** (681b(a)(2));
   supplement reports; preserve data (681b(a)(3)-(4)).
-- **Penalties:** none applies yet. `VERIFY:` enforcement tools in 681d.
+- **Penalties:** none applies yet. The statute's enforcement route is a request for information,
+  then, after 72 hours without an adequate answer, a subpoena, a civil action to enforce it and
+  contempt of court; information obtained by subpoena can be passed on for regulatory or criminal
+  action (681d(b)-(d)). State, local, tribal and territorial government entities are excluded
+  (681d(f)).
 - **For a software product:** do not file under CIRCIA yet. Design the incident record so a
   72-hour report and a 24-hour ransom report can be produced, with data preservation switched on.
 - **Source:** [6 U.S.C. 681b](https://www.govinfo.gov/link/uscode/6/681b),

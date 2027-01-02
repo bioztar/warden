@@ -40,7 +40,7 @@ latest annual edition govinfo served (2024; 2025 for the title 6 sections).
 | https://www.ecfr.gov/current/title-45/part-171 | Information blocking |
 | https://www.govinfo.gov/link/uscode/42/300jj-52 | Information blocking penalties |
 | https://www.federalregister.gov/documents/2025/12/29/2025-23896/health-data-technology-and-interoperability-astponc-deregulatory-actions-to-unleash-prosperity | Proposed deregulatory changes |
-| https://www.federalregister.gov/documents/2025/12/29/2025-23890/health-data-technology-and-interoperability-patient-engagement-information-sharing-and-public-health | Proposed withdrawal of remaining HTI-2 proposals |
+| https://www.federalregister.gov/documents/2025/12/29/2025-23890/health-data-technology-and-interoperability-patient-engagement-information-sharing-and-public-health | Withdrawal of remaining HTI-2 proposals |
 | https://www.govinfo.gov/link/uscode/42/290dd-2 | Part 2 penalties |
 
 ## Finance
@@ -55,6 +55,7 @@ latest annual edition govinfo served (2024; 2025 for the title 6 sections).
 | https://www.ecfr.gov/current/title-17/part-248 | Regulation S-P |
 | https://www.federalregister.gov/documents/2024/06/03/2024-11116/regulation-s-p-privacy-of-consumer-financial-information-and-safeguarding-customer-information | S-P compliance periods |
 | https://www.ecfr.gov/current/title-12/part-53 | OCC incident notice |
+| https://www.ecfr.gov/current/title-12/part-225 | Federal Reserve incident notice (subpart N) |
 | https://www.ecfr.gov/current/title-12/part-304 | FDIC incident notice |
 | https://www.ecfr.gov/current/title-12/part-748 | NCUA cyber incident report |
 | https://www.govinfo.gov/link/uscode/15/1681b | FCRA permissible purposes |
@@ -108,6 +109,8 @@ latest annual edition govinfo served (2024; 2025 for the title 6 sections).
 | https://www.govinfo.gov/link/uscode/6/681b | CIRCIA duties and rulemaking deadline |
 | https://www.reginfo.gov/public/do/eAgendaViewRule?pubId=202510&RIN=1670-AA04 | CIRCIA target date |
 | https://www.federalregister.gov/documents/2026/02/13/2026-02948/cyber-incident-reporting-for-critical-infrastructure-act-circia-rulemaking-town-hall-meetings | Town halls |
+| https://www.govinfo.gov/link/uscode/6/681d | CIRCIA enforcement |
+| https://www.archives.gov/founding-docs/amendments-11-27 | Twentieth Amendment, end of congressional terms |
 | https://www.govinfo.gov/link/uscode/6/1510 | Original sunset |
 | https://www.govinfo.gov/link/uscode/6/1503 | Monitoring and sharing authority |
 | https://www.govinfo.gov/content/pkg/PLAW-119publ37/html/PLAW-119publ37.htm | Extension to 30 January 2026 |
@@ -160,6 +163,7 @@ latest annual edition govinfo served (2024; 2025 for the title 6 sections).
 | https://www.federalregister.gov/documents/2025/04/18/2025-06477 | Correcting amendment |
 | https://www.govinfo.gov/link/uscode/15/9901 | PADFA, and division H (foreign adversary controlled applications) |
 | https://www.govinfo.gov/link/uscode/10/4872 | Covered nations |
+| https://www.ecfr.gov/current/title-31/part-501 | Inflation-adjusted IEEPA civil maximum |
 | https://publications.europa.eu/resource/celex/32023D1795 | Data Privacy Framework adequacy decision |
 | https://publications.europa.eu/resource/celex/62025CN0703 | Latombe appeal notice (C/2025/6610) |
 | https://www.supremecourt.gov/docket/docketfiles/html/public/25-332.html | Trump v. Slaughter, judgment date |
