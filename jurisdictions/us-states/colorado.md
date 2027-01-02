@@ -15,7 +15,7 @@ State. **Read the codified statute before relying on a threshold or penalty.**
 | Privacy Act Rules, 4 CCR 904-3 | Regulation | **In force** | Signals from 1 Jul 2024 | Same | [Rules](https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12259) |
 | Biometric amendments | Statute | **In force** | 1 Jul 2025 | Anyone holding biometric identifiers, as defined | [HB24-1130](https://leg.colorado.gov/bills/hb24-1130) |
 | Minors' data amendments | Statute | **In force** | 1 Oct 2025 | Controllers, at any volume | [SB24-041](https://leg.colorado.gov/bills/sb24-041) |
-| Sensitive-data amendments | Statute | Adopted; signed 23 May 2025 (`VERIFY:` start date) | — | Controllers | [SB25-276](https://leg.colorado.gov/bills/sb25-276) |
+| Sensitive-data amendments | Statute | **Adopted, not yet applying** or **In force**: `VERIFY:` (signed 23 May 2025; start date not confirmed) | — | Controllers | [SB25-276](https://leg.colorado.gov/bills/sb25-276) |
 | Security, disposal and breach duties | Statute | **In force** | Signed 29 May 2018 | Holders of personal information | [HB18-1128](https://leg.colorado.gov/bills/hb18-1128) |
 
 ## Colorado Privacy Act

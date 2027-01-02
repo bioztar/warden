@@ -85,7 +85,8 @@ December 2025.
   or a parent consents (§1501(1)); no feed notifications to a known minor between midnight and
   6 a.m. Eastern without parental consent (§1502); age data used only for that purpose and
   deleted at once (§1501(3)).
-- **Penalties:** Attorney General; up to $5,000 per violation (§1508).
+- **Penalties:** Attorney General; up to $5,000 per violation, and no action earlier than 180
+  days after 25 January 2027, which is late July 2027 (§1508(1)).
 - **For a software product:** non-personalised default feed; quiet hours; age assurance that
   follows the Attorney General's regulations.
 

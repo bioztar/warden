@@ -1,8 +1,7 @@
 <!-- last checked: 2027-01-02 -->
 # Sources: US states
 
-Official pages opened on 2 January 2027 (or, where noted, on the session date that followed
-it). All are in English.
+Official pages. Every row below was opened on **2 January 2027** and is in **English**.
 
 ## Comprehensive privacy laws
 
@@ -68,7 +67,19 @@ it). All are in English.
 | https://law.lis.virginia.gov/vacode/title18.2/chapter6/section18.2-186.6/ | Virginia breach notice |
 | https://law.lis.virginia.gov/vacode/title1/chapter2/section1-214/ | Default effective date of acts |
 
+## Colorado security and New York
+
+| URL | What it proves |
+|---|---|
 | https://leg.colorado.gov/bills/hb18-1128 | Colorado security, disposal and breach act summary |
+| https://www.nysenate.gov/legislation/laws/GBS/899-AA | New York breach notification |
+| https://www.nysenate.gov/legislation/laws/GBS/899-BB | New York data security |
+| https://www.nysenate.gov/legislation/laws/GBS/350-D | Civil penalty amount |
+| https://www.dfs.ny.gov/cybersecurity/23-NYCRR-Part-500 | DFS cybersecurity regulation text |
+| https://www.nysenate.gov/legislation/laws/GBS/899-EE | Child Data Protection Act definitions (also 899-FF, 899-II, 899-KK, 899-MM) |
+| https://www.nysenate.gov/legislation/bills/2023/S7695/amendment/B | Signature and effective clause of that act |
+| https://www.nysenate.gov/legislation/laws/GBS/1501 | SAFE for Kids Act (also 1500, 1502, 1508) and its effective date |
+| https://www.nysenate.gov/legislation/bills/2025/S929 | Veto of the health information privacy bill |
 
 ## Pages that refused or did not answer
 
