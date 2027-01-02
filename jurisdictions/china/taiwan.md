@@ -29,6 +29,8 @@ dollars.
   (art. 48); the representative can be fined too (art. 50). Damages of NT$500–20,000 per person per event
   where loss is hard to prove, capped at NT$200 million per cause unless the benefit involved is
   higher (arts. 28–29). Criminal offences (art. 41).
+- **Authority:** for now the sector authorities and municipal or county governments (arts.
+  47–48).
 - **For a software product:** notice at collection, marketing opt-out, breach notice, a written
   security programme; check the sector authority's security-maintenance rules.
 - **Source:** [current and previous versions](https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=I0050021)
@@ -63,6 +65,7 @@ dollars.
   hours (major); investigation report within 1 month (art. 13).
 - **Penalties:** not reporting: NT$300,000–10 million (art. 29); plan and report failures:
   NT$100,000–5 million if not corrected (art. 30).
+- **Authority:** Ministry of Digital Affairs (art. 2); sector authorities for their bodies.
 - **For a software product:** suppliers to government or these bodies get security clauses, an
   expectation of certified or demonstrably sound processes, and 1-hour escalation.
 - **Source:** [Act](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030297) ·

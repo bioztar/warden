@@ -29,6 +29,8 @@ Network Data Regulations art. 19) belong in
   possible licence revocation; core-data violations RMB 2–10 million (art. 45). Unlawful export
   of important data up to RMB 10 million (art. 46). Data to a foreign authority without
   approval: up to RMB 1 million, up to RMB 5 million if serious consequences (art. 48).
+- **Authority:** CAC coordinates network data; sector departments, police and state security
+  act in their fields (art. 6).
 - **For a software product:** data inventory with classes; a legal-hold and foreign-request
   process that routes China-stored data to approval; incident plan.
 - **Source:** [DSL on cac.gov.cn](https://www.cac.gov.cn/2021-06/11/c_1624994566919140.htm)
@@ -71,6 +73,7 @@ Network Data Regulations art. 19) belong in
 - **Penalties:** arts. 55–57. Examples: up to RMB 1 million for many processor and platform
   duties if not corrected or serious (art. 55); up to RMB 10 million for skipping national
   security review (art. 56); up to RMB 2 million for important-data duty failures (art. 57).
+- **Authority:** CAC coordinates network data security and supervision (art. 47).
 - **For a software product:** encryption, backup and access control by default; a public
   complaints channel; a one-place privacy notice with data, purposes and recipients as lists;
   account-closure deletion and portability jobs; three-year records of sharing and entrusting;

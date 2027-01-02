@@ -24,6 +24,9 @@ was read (Chinese and Portuguese are both official); summaries are ours. Amounts
 - **Penalties:** MOP 4,000–40,000 or 8,000–80,000 for administrative breaches (art. 33);
   notification failures up to MOP 100,000 for companies, doubled for data needing prior
   authorisation (art. 32); crimes with prison (arts. 37–41).
+- **Authority:** the public authority under the Act; the official bulletin page points to Chief
+  Executive Dispatch 83/2007, which created the Office for Personal Data Protection.
+  `VERIFY:` the authority's current name.
 - **For a software product:** check whether you must notify or get authorisation before launch;
   document the transfer basis for any hosting outside Macao.
 - **Source:** [Law 8/2005](https://bo.dsaj.gov.mo/bo/i/2005/34/lei08.asp)
@@ -39,6 +42,8 @@ was read (Chinese and Portuguese are both official); summaries are ours. Amounts
   a **yearly report** (art. 12); cooperation and access (art. 13). Network operators verify
   customer identity for internet, domain and telecom services (art. 25).
 - **Penalties:** MOP 150,000–5 million; some duties MOP 50,000–150,000 (art. 15).
+- **Authority:** the cybersecurity incident response centre (CARIC) and each sector's
+  supervisory body (art. 11).
 - **For a software product:** vendors to Macao operators should expect incident and audit
   clauses. `VERIFY:` incident deadlines set in sector technical standards, which were not read.
 - **Source:** [Law 13/2019](https://bo.dsaj.gov.mo/bo/i/2019/25/lei13.asp)

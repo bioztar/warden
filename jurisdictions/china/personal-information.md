@@ -143,6 +143,8 @@ over networks, including list-style disclosure of data and recipients (arts. 21â
   `grxxbh.cacdtsc.cn`. The 2026 report is due by the end of January 2027.
 - **Reach:** the April 2026 CAC Q&A says the audit applies whether or not you identify which
   users are minors.
+- **For a software product:** keep last year's audit result and its evidence ready to upload;
+  set a filing task every January if any user may be a minor.
 - **Source:** [announcement](https://www.cac.gov.cn/2025-12/29/c_1768735145606358.htm) Â·
   [Q&A](https://www.cac.gov.cn/2026-04/29/c_1779200509387274.htm)
 

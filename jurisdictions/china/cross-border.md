@@ -14,6 +14,11 @@ transfer (`ASSUMED:` from the broad definitions; check the specific case).
   year** (arts. 5, 7, 8). The count **restarted on 1 January 2027**. Important data is not part
   of the personal-information counts (art. 5).
 
+**Authority and penalties (all routes):** the CAC nationally; filings go through the
+provincial cyberspace office (Assessment Measures art. 7; Standard Contract Measures art. 7).
+Breaches are handled under PIPL, the Data Security Law and the Cybersecurity Law (Assessment
+Measures art. 18; Standard Contract Measures art. 12).
+
 **Check the exemptions first.** They override the assessment and contract rows (arts. 7 and 8,
 closing sentences), and all of them except the 100,000 allowance are also open to CII operators.
 
@@ -45,7 +50,9 @@ The art. 5 exemptions cover personal information only, never important data.
 - Splitting volumes to stay under a threshold is forbidden (Standard Contract Measures art. 4;
   Certification Measures art. 5).
 - **Necessity:** CAC's July 2026 Q&A says sending Chinese job applicants' data to a foreign
-  head office that takes no part in hiring is not necessary.
+  head office or affiliate that takes no part in the **hiring decision** for them is not
+  necessary. If it does take part in the decision, send only as many applicants and fields as
+  the decision needs, and use the normal route, notice, separate consent and impact assessment.
 - **For a software product:** record region and recipient for every personal-data flow; keep a
   per-calendar-year count of distinct people, split into sensitive and not; alert well before
   100,000, 1 million and 10,000.

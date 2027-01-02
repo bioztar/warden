@@ -32,7 +32,8 @@ here are our own and unofficial. Money is in renminbi (RMB).
 - **Penalties (art. 61, operators):** warning and RMB 10,000–50,000; if uncorrected or harmful,
   RMB 50,000–500,000; large data leaks or partial loss of critical infrastructure functions,
   RMB 500,000–2 million; loss of main functions, **RMB 2–10 million**, with persons up to
-  RMB 1 million. Product breaches, if uncorrected or harmful: RMB 50,000–500,000 (art. 62).
+  RMB 1 million. CII operators start higher: RMB 50,000–100,000, or RMB 100,000–1 million if
+  uncorrected or harmful. Product breaches, if uncorrected or harmful: RMB 50,000–500,000 (art. 62).
   Unlawful content handling:
   up to RMB 10 million and app or site shutdown (art. 69). Mitigation rules of the
   Administrative Penalty Law apply (art. 73). Civil liability (art. 76).
@@ -52,6 +53,8 @@ here are our own and unofficial. Money is in renminbi (RMB).
 - **Duties:** grade the system; for level 2 and above, file with the city-level police
   **within 30 days** of grading (2007 Measures art. 15); level 3 evaluated at least yearly and
   level 4 every six months (art. 14).
+- **Authority:** city-level police take the filing (2007 Measures art. 15).
+- **Penalties:** for failing the duty, those of Cybersecurity Law art. 61 (above).
 - **For a software product:** decide the level per system early; level 3 brings yearly external
   evaluation and yearly on-site police inspection (below).
 - **Source:** [2007 Measures, Tibet police page](https://gat.xizang.gov.cn/bsfw_3269/bszn/wlaq/wlaqdjbh/201906/t20190611_170397.html)
@@ -75,6 +78,7 @@ here are our own and unofficial. Money is in renminbi (RMB).
   logs, classified protection, attack defences, remediation, content controls, algorithm
   governance, data and personal-information duties, assistance to police (art. 7).
 - **Penalties:** under the underlying laws (art. 16).
+- **Authority:** public security organs (police) (art. 2).
 - **For a software product:** keep an inspection pack (filing, evaluation report, policies,
   log retention proof, fix tickets); expect announced remote testing and do not block it blindly.
 - **Source:** [Order 176, Pingliang government copy](https://pingliang.gov.cn/zfxxgk/fdzdgknr/lzyj/zysjzc/art/2026/art_851c320c89914a2987475eff9fb044ee.html)
@@ -102,8 +106,11 @@ here are our own and unofficial. Money is in renminbi (RMB).
   certified cryptography products (art. 9), protection of important data and personal
   information with it (art. 10) and a yearly cryptography application security evaluation
   (art. 13).
-- **Penalties:** RMB 100,000–1 million for uncorrected operator failures (Regulations
-  arts. 39–40); using unreviewed products: 1–10 times the purchase amount (art. 41).
+- **Penalties:** RMB 100,000–1 million for operator failures that are uncorrected or cause
+  harm (Regulations arts. 39–40); using unreviewed products: 1–10 times the purchase amount
+  (art. 41).
+- **Authority:** sector protection authorities designate and supervise (Regulations arts. 10,
+  39); police for some breaches (art. 40).
 - **For a software product:** if you sell to a CII operator, expect security agreements,
   review clauses, China-hosted data and certified cryptography.
 - **Source:** [Regulations](https://www.cac.gov.cn/2021-08/17/c_1630785976988160.htm) ·
@@ -117,6 +124,8 @@ here are our own and unofficial. Money is in renminbi (RMB).
   than 1 million users** must file before listing abroad (art. 7). The office decides within
   10 working days whether to review; initial review 30 working days, extendable by 15
   (arts. 9, 11).
+- **Authority:** Cybersecurity Review Office at the CAC (art. 4).
+- **Penalties:** under the Cybersecurity Law and Data Security Law (art. 20).
 - **For a software product:** suppliers to CII operators should expect cooperation clauses and a
   wait while a purchase is reviewed; a consumer platform should alert before 1 million users if
   a foreign listing is planned.
@@ -151,6 +160,7 @@ here are our own and unofficial. Money is in renminbi (RMB).
 - **Penalties:** under the underlying laws; heavier for late or hidden reports causing serious
   harm; lighter or none if you took reasonable measures and reported on time (arts. 10–11).
   Hotline 12387 (art. 9).
+- **Authority:** CAC nationally, provincial cyberspace offices locally (art. 3).
 - **For a software product:** a grading step at triage; a 4-hour on-call path in Chinese; vendor
   notification clauses; a 30-day review template.
 - **Source:** [Measures](https://www.cac.gov.cn/2025-09/15/c_1759583017717009.htm)
@@ -173,6 +183,8 @@ here are our own and unofficial. Money is in renminbi (RMB).
   Operators verify and fix (art. 8). Publishers: no details before a fix without agreement and
   a report; no exploit tools; **no unpublished vulnerability data to overseas parties other
   than the product provider** (art. 9).
+- **Authority:** CAC coordinates; MIIT and the police supervise (art. 3).
+- **Penalties:** under the Cybersecurity Law (arts. 12–15).
 - **For a software product:** a security contact, intake log, 2-day filing step for China
   releases; adjust bug bounty and disclosure policy.
 - **Source:** [Provisions](https://www.cac.gov.cn/2021-07/13/c_1627761607640342.htm) (its
@@ -186,6 +198,9 @@ here are our own and unofficial. Money is in renminbi (RMB).
   testing.
 - **First product class:** consumer networked cameras (catalogue and rules issued June 2026).
   A second catalogue is a draft.
+- **Authority:** CAC, MIIT and the Ministry of Public Security (art. 4).
+- **Penalties:** for faked test results or forged labels, under the Cybersecurity Law and
+  testing-body rules (art. 17).
 - **For a software product:** nothing is required. Camera makers who opt in: no weak or
   universal default passwords, a vulnerability process and software updates from level 1.
 - **Source:** [Measures](https://www.cac.gov.cn/2026-04/10/c_1777558393316312.htm) ·
