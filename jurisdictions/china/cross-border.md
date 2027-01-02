@@ -14,10 +14,11 @@ transfer (`ASSUMED:` from the broad definitions; check the specific case).
   year** (arts. 5, 7, 8). The count **restarted on 1 January 2027**. Important data is not part
   of the personal-information counts (art. 5).
 
-**Authority and penalties (all routes):** the CAC nationally; filings go through the
-provincial cyberspace office (Assessment Measures art. 7; Standard Contract Measures art. 7).
-Breaches are handled under PIPL, the Data Security Law and the Cybersecurity Law (Assessment
-Measures art. 18; Standard Contract Measures art. 12).
+**Authority and penalties (assessment and standard contract):** the CAC nationally; filings go
+through the provincial cyberspace office (Assessment Measures art. 7; Standard Contract
+Measures art. 7). Breaches are handled under PIPL and related laws (Assessment Measures
+art. 18; Standard Contract Measures art. 12). Certification has its own line
+[below](#certification).
 
 **Check the exemptions first.** They override the assessment and contract rows (arts. 7 and 8,
 closing sentences), and all of them except the 100,000 allowance are also open to CII operators.
@@ -103,8 +104,12 @@ The art. 5 exemptions cover personal information only, never important data.
 - **Duties:** notice, separate consent and impact assessment first (art. 6); apply to a
   certification body, foreign controllers through their China entity or representative
   (art. 7). Certificate valid 3 years; renew 6 months before expiry (art. 8).
-- **Bodies:** named in the CAC's September 2026 Q&A, which says certification also can be used
-  to show compliance at any volume (it does not replace a required assessment).
+- **Bodies:** named in the CAC's September 2026 Q&A. It also says certification may be obtained
+  at any volume to show that processing meets GB/T 35273 and GB/T 46068; that does not replace
+  a required assessment.
+- **Authority:** the market regulator and the CAC supervise certification (art. 13).
+- **Penalties:** under PIPL, the Network Data Regulations and the Certification and
+  Accreditation Regulations (art. 17).
 - **For a software product:** record the notice, separate consent and impact assessment before
   the first transfer; a foreign vendor needs its China entity or representative to apply; diary
   the renewal 6 months before expiry.
