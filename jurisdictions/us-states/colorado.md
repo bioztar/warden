@@ -69,8 +69,9 @@ State. **Read the codified statute before relying on a threshold or penalty.**
 
 - Written disposal policy and reasonable security procedures, including through service
   providers; expanded rules on who must be notified of a breach and what the notice contains
-  ([bill summary](https://leg.colorado.gov/bills/hb18-1128); C.R.S. §6-1-716).
-- `VERIFY:` the notice deadline and the Attorney General threshold in §6-1-716.
+  ([bill summary](https://leg.colorado.gov/bills/hb18-1128)).
+- `VERIFY:` the notice deadline, the Attorney General threshold and the codified section
+  number.
 
 ## Could not verify
 
@@ -82,4 +83,4 @@ State. **Read the codified statute before relying on a threshold or penalty.**
 
 ## Check next
 
-- Codified §§6-1-1304, 6-1-1311 and 6-1-716; 2027 session amendments.
+- Codified §§6-1-1304 and 6-1-1311 and the breach section; 2027 session amendments.
