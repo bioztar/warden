@@ -85,3 +85,20 @@ the Federal Register and US Code are the official publications. US Code sections
 | https://www.govinfo.gov/link/uscode/18/2713 | Data located abroad |
 | https://www.govinfo.gov/link/uscode/18/1030 | Computer access |
 | https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm | TAKE IT DOWN Act |
+
+## Cyber incident reporting and disclosure
+
+| URL | What it supports |
+|---|---|
+| https://www.federalregister.gov/documents/2023/08/04/2023-16194/cybersecurity-risk-management-strategy-governance-and-incident-disclosure | Item 1.05, compliance dates |
+| https://www.ecfr.gov/current/title-17/part-229 | Regulation S-K Item 106 |
+| https://www.govinfo.gov/link/uscode/6/681b | CIRCIA duties and rulemaking deadline |
+| https://www.reginfo.gov/public/do/eAgendaViewRule?pubId=202510&RIN=1670-AA04 | CIRCIA target date |
+| https://www.federalregister.gov/documents/2026/02/13/2026-02948/cyber-incident-reporting-for-critical-infrastructure-act-circia-rulemaking-town-hall-meetings | Town halls |
+| https://www.govinfo.gov/link/uscode/6/1510 | Original sunset |
+| https://www.govinfo.gov/link/uscode/6/1503 | Monitoring and sharing authority |
+| https://www.govinfo.gov/content/pkg/PLAW-119publ37/html/PLAW-119publ37.htm | Extension to 30 January 2026 |
+| https://www.govinfo.gov/content/pkg/PLAW-119publ75/html/PLAW-119publ75.htm | Extension to 30 September 2026 |
+| https://www.govinfo.gov/content/pkg/PLAW-119publ103/html/PLAW-119publ103.htm | Extension to 11 December 2026 |
+| https://www.govinfo.gov/content/pkg/BILLS-119hr1520enr/html/BILLS-119hr1520enr.htm | Extension to 19 March 2027 (enrolled text) |
+| https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/ | Signed 12 December 2026 |
