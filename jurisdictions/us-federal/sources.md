@@ -4,7 +4,18 @@
 Every official page below was opened on 2 January 2027. All are in English (the authoritative
 language). eCFR text is the continuously updated editorial compilation, as of 30 December 2026;
 the Federal Register and US Code are the official publications. US Code sections were read in the
-2024 edition on govinfo.
+latest annual edition govinfo served (2024; 2025 for the title 6 sections).
+
+## Privacy bills
+
+| URL | What it supports |
+|---|---|
+| https://www.govinfo.gov/content/pkg/BILLS-119hr8413ih/html/BILLS-119hr8413ih.htm | SECURE Data Act text |
+| https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8413.xml | SECURE Data Act status |
+| https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8014.xml | Online Privacy Act status |
+| https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s836.xml | COPPA 2.0 bill status |
+| https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1748.xml | Kids Online Safety Act status |
+| https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7757.xml | KIDS Act status |
 
 ## Health
 
@@ -28,6 +39,8 @@ the Federal Register and US Code are the official publications. US Code sections
 | https://www.ecfr.gov/current/title-16/part-1 | FTC civil penalty amounts (1.98) |
 | https://www.ecfr.gov/current/title-45/part-171 | Information blocking |
 | https://www.govinfo.gov/link/uscode/42/300jj-52 | Information blocking penalties |
+| https://www.federalregister.gov/documents/2025/12/29/2025-23896/health-data-technology-and-interoperability-astponc-deregulatory-actions-to-unleash-prosperity | Proposed deregulatory changes |
+| https://www.federalregister.gov/documents/2025/12/29/2025-23890/health-data-technology-and-interoperability-patient-engagement-information-sharing-and-public-health | Proposed withdrawal of remaining HTI-2 proposals |
 | https://www.govinfo.gov/link/uscode/42/290dd-2 | Part 2 penalties |
 
 ## Finance
