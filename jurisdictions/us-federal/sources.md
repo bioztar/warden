@@ -51,8 +51,37 @@ the Federal Register and US Code are the official publications. US Code sections
 | https://www.govinfo.gov/link/uscode/15/1681s-2 | Furnisher duties |
 | https://www.federalregister.gov/documents/2025/01/14/2024-30824/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v | Medical debt rule |
 | https://www.govinfo.gov/content/pkg/USCOURTS-txed-4_25-cv-00016/pdf/USCOURTS-txed-4_25-cv-00016-0.pdf | Vacatur of medical debt rule |
-| https://www.federalregister.gov/documents/search?conditions%5Bcfr%5D%5Btitle%5D=12&conditions%5Bcfr%5D%5Bpart%5D=1022 | Data broker withdrawal (2025-08644), 2027 disclosure charge (2026-25161) |
+| https://www.federalregister.gov/documents/2025/05/15/2025-08644/protecting-americans-from-harmful-data-broker-practices-regulation-v-withdrawal-of-proposed-rule | Data broker withdrawal |
+| https://www.federalregister.gov/documents/2026/12/10/2026-25161/fair-credit-reporting-act-disclosures | 2027 disclosure charge |
 | https://www.federalregister.gov/documents/2025/10/28/2025-19671/fair-credit-reporting-act-preemption-of-state-laws | Preemption interpretive rule |
 | https://www.ecfr.gov/current/title-12/part-1033 | Section 1033 rule and printed dates |
 | https://www.govinfo.gov/content/pkg/USCOURTS-kyed-5_24-cv-00304/pdf/USCOURTS-kyed-5_24-cv-00304-1.pdf | Injunction of 29 October 2025 |
 | https://www.federalregister.gov/documents/2025/08/22/2025-16139/personal-financial-data-rights-reconsideration | Reconsideration |
+
+## Consumer, children, education, communications
+
+| URL | What it supports |
+|---|---|
+| https://www.govinfo.gov/link/uscode/15/45 | FTC Act section 5 |
+| https://www.ecfr.gov/current/title-16/part-312 | COPPA Rule |
+| https://www.federalregister.gov/documents/2025/04/22/2025-05904/childrens-online-privacy-protection-rule | Amendment dates |
+| https://www.ecfr.gov/current/title-34/part-99 | FERPA rules |
+| https://www.govinfo.gov/link/uscode/20/1232g | FERPA statute |
+| https://www.govinfo.gov/link/uscode/18/2710 | VPPA |
+| https://www.supremecourt.gov/docket/docketfiles/html/public/25-459.html | Decision date |
+| https://www.supremecourt.gov/opinions/26pdf/25-459_new_o7jp.pdf | *Salazar v. Paramount* holding |
+| https://www.govinfo.gov/link/uscode/47/227 | TCPA |
+| https://www.ecfr.gov/current/title-47/part-64 | TCPA rules (64.1200) |
+| https://www.federalregister.gov/documents/2026/10/26/2026-21821/enhancing-the-ability-of-consumers-to-control-the-robocalls | Revocation rule |
+| https://www.federalregister.gov/documents/2026/10/26/2026-21820/modernizing-the-ability-of-consumers-to-control-robocalls | Further proposal |
+| https://www.federalregister.gov/documents/2025/08/29/2025-16641/delete-delete-delete-targeting-and-eliminating-unlawful-text-messages-rules-and-regulations | One-to-one consent vacatur |
+| https://www.govinfo.gov/link/uscode/15/7704 | CAN-SPAM duties |
+| https://www.govinfo.gov/link/uscode/15/7706 | CAN-SPAM enforcement |
+| https://www.ecfr.gov/current/title-16/part-316 | CAN-SPAM rule |
+| https://www.govinfo.gov/link/uscode/18/2511 | Interception |
+| https://www.govinfo.gov/link/uscode/18/2520 | Civil damages |
+| https://www.govinfo.gov/link/uscode/18/2701 | Stored communications |
+| https://www.govinfo.gov/link/uscode/18/2702 | Disclosure limits |
+| https://www.govinfo.gov/link/uscode/18/2713 | Data located abroad |
+| https://www.govinfo.gov/link/uscode/18/1030 | Computer access |
+| https://www.govinfo.gov/content/pkg/PLAW-119publ12/html/PLAW-119publ12.htm | TAKE IT DOWN Act |

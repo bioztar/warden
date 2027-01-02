@@ -108,8 +108,8 @@ Overview: [index.md](index.md).
   - The proposed data broker rule was **Blocked, repealed or lapsed**: withdrawn on 15 May 2025.
   - An interpretive rule of 28 October 2025 (90 FR 48710) states that the FCRA generally preempts
     state laws touching broad areas of credit reporting.
-  - The yearly maximum charge for file disclosures was updated from 1 January 2027
-    (FR 2026-25161).
+  - **From 1 January 2027** the maximum charge for a file disclosure is **$16.50**
+    (91 FR 80835).
 - **For a software product:** log who pulled which report and for what purpose; build the adverse
   action notice into decision flows; give disputes a 30-day timer.
 - **Source:** [15 U.S.C. 1681b](https://www.govinfo.gov/link/uscode/15/1681b),
