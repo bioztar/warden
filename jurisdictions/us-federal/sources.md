@@ -29,3 +29,30 @@ the Federal Register and US Code are the official publications. US Code sections
 | https://www.ecfr.gov/current/title-45/part-171 | Information blocking |
 | https://www.govinfo.gov/link/uscode/42/300jj-52 | Information blocking penalties |
 | https://www.govinfo.gov/link/uscode/42/290dd-2 | Part 2 penalties |
+
+## Finance
+
+| URL | What it supports |
+|---|---|
+| https://www.govinfo.gov/link/uscode/15/6801 | GLBA purpose |
+| https://www.govinfo.gov/link/uscode/15/6802 | Opt-out |
+| https://www.govinfo.gov/link/uscode/15/6803 | Privacy notice and annual notice exception |
+| https://www.ecfr.gov/current/title-12/part-1016 | Regulation P |
+| https://www.ecfr.gov/current/title-16/part-314 | Safeguards Rule |
+| https://www.ecfr.gov/current/title-17/part-248 | Regulation S-P |
+| https://www.federalregister.gov/documents/2024/06/03/2024-11116/regulation-s-p-privacy-of-consumer-financial-information-and-safeguarding-customer-information | S-P compliance periods |
+| https://www.ecfr.gov/current/title-12/part-53 | OCC incident notice |
+| https://www.ecfr.gov/current/title-12/part-304 | FDIC incident notice |
+| https://www.ecfr.gov/current/title-12/part-748 | NCUA cyber incident report |
+| https://www.govinfo.gov/link/uscode/15/1681b | FCRA permissible purposes |
+| https://www.govinfo.gov/link/uscode/15/1681i | Reinvestigation |
+| https://www.govinfo.gov/link/uscode/15/1681m | Adverse action |
+| https://www.govinfo.gov/link/uscode/15/1681n | Willful violation liability |
+| https://www.govinfo.gov/link/uscode/15/1681s-2 | Furnisher duties |
+| https://www.federalregister.gov/documents/2025/01/14/2024-30824/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v | Medical debt rule |
+| https://www.govinfo.gov/content/pkg/USCOURTS-txed-4_25-cv-00016/pdf/USCOURTS-txed-4_25-cv-00016-0.pdf | Vacatur of medical debt rule |
+| https://www.federalregister.gov/documents/search?conditions%5Bcfr%5D%5Btitle%5D=12&conditions%5Bcfr%5D%5Bpart%5D=1022 | Data broker withdrawal (2025-08644), 2027 disclosure charge (2026-25161) |
+| https://www.federalregister.gov/documents/2025/10/28/2025-19671/fair-credit-reporting-act-preemption-of-state-laws | Preemption interpretive rule |
+| https://www.ecfr.gov/current/title-12/part-1033 | Section 1033 rule and printed dates |
+| https://www.govinfo.gov/content/pkg/USCOURTS-kyed-5_24-cv-00304/pdf/USCOURTS-kyed-5_24-cv-00304-1.pdf | Injunction of 29 October 2025 |
+| https://www.federalregister.gov/documents/2025/08/22/2025-16139/personal-financial-data-rights-reconsideration | Reconsideration |
