@@ -73,6 +73,19 @@ parts relied on). Language: zh = Chinese, en = English, pt = Portuguese.
 | https://www.cac.gov.cn/2026-01/10/c_1769603446094128.htm | App personal information draft | zh |
 | https://www.cac.gov.cn/2026-11/20/c_1796931132798351.htm | Second label catalogue draft | zh |
 
+## National standards
+
+Search result pages of the official standards platform (status and dates only; no standard text
+was read).
+
+| URL | What it proves | Lang |
+|---|---|---|
+| https://std.samr.gov.cn/search/stdPage?q=GB%2FT+43697-2024&tid= | GB/T 43697-2024 current, from 1 October 2024 | zh |
+| https://std.samr.gov.cn/search/stdPage?q=GB%2FT+22239-2019&tid= | GB/T 22239-2019 current, from 1 December 2019 | zh |
+| https://std.samr.gov.cn/search/stdPage?q=%E7%94%B5%E5%AD%90%E4%BA%A7%E5%93%81%E4%BF%A1%E6%81%AF%E6%B8%85%E9%99%A4&tid= | GB 46864-2025, from 1 January 2027 | zh |
+| https://std.samr.gov.cn/search/stdPage?q=GB+46859-2025&tid= | GB 46859-2025, from 1 January 2027 | zh |
+| https://std.samr.gov.cn/gb/search/gbDetailed?id=E116673EA6C7A3B7E05397BE0A0AC6BF | Standards committee plan entry linked to the classified protection baseline | zh |
+
 ## Hong Kong
 
 | URL | What it proves | Lang |

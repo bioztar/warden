@@ -106,8 +106,8 @@ These sit on top of the laws above. Check the sector before selling into it.
 |---|---|---|---|---|
 | Central-bank business areas | PBOC Data Security Measures, Order 2025 No. 3 | In force from 30 June 2025 (art. 56) | Three data grades (art. 9); API and front-gateway inventory and testing (art. 36); important-data processors file a yearly assessment **by 15 January** (art. 42) | [gov.cn](https://www.gov.cn/zhengce/202606/content_7072643.htm) |
 | Central-bank business areas, incidents | PBOC Cybersecurity Incident Reporting Measures | In force from 1 August 2025 | Larger incidents: short report in 1 hour, full report in 24 hours; major ones: progress every 2 hours, review within 10 working days | [Wuhan government explainer](https://jrj.wuhan.gov.cn/ztzl_57/xyrd/yxy/202506/t20250604_2590422.shtml) (`VERIFY:` against the rule text) |
-| Banking and insurance | NFRA Data Security Measures (金规〔2024〕24号) | In force | Incident: report in 2 hours, written report in 24 hours, review within 5 working days of closing; especially major incidents also need updates every 2 hours (art. 69); report bulk sensitive-data sharing or entrusting 20 working days before signing (art. 73); yearly assessment **by 15 January** (art. 74) | [nfra.gov.cn](https://www.nfra.gov.cn/chinese/OFFICE/PDF/1192308.pdf) |
-| Industry, telecom, radio | MIIT Data Security Measures (trial) | In force | File catalogues of important and core data with the local regulator; update within 3 months of a 30% change (art. 12); export needs assessment where law requires local storage (art. 21) | [gov.cn](https://app.www.gov.cn/govdata/gov/202212/14/495298/article.html) |
+| Banking and insurance | NFRA Data Security Measures (金规〔2024〕24号) | In force since publication (art. 81; text dated 27 December 2024) | Incident: report in 2 hours, written report in 24 hours, review within 5 working days of closing; especially major incidents also need updates every 2 hours (art. 69); report bulk sensitive-data sharing or entrusting 20 working days before signing (art. 73); yearly assessment **by 15 January** (art. 74) | [nfra.gov.cn](https://www.nfra.gov.cn/chinese/OFFICE/PDF/1192308.pdf) |
+| Industry, telecom, radio | MIIT Data Security Measures (trial) | In force from 1 January 2023 (art. 42) | File catalogues of important and core data with the local regulator; update within 3 months of a 30% change (art. 12); export needs assessment where law requires local storage (art. 21) | [gov.cn](https://app.www.gov.cn/govdata/gov/202212/14/495298/article.html) |
 | Automotive | Several Provisions on Automotive Data Security (trial) | In force from 1 October 2021 (art. 19) | Important data stored in China, export only after assessment (art. 11); yearly report **by 15 December** (art. 13) | [cac.gov.cn](https://www.cac.gov.cn/2021-08/20/c_1631049984897667.htm) |
 
 Finance (April 2025) and automotive (February 2026) cross-border guides exist, as listed on a
@@ -117,8 +117,8 @@ opened. Health and other sectors were not covered in this pass.
 ## Standards
 
 China's national standards (GB, GB/T) shape how regulators read the rules. `GB/T` standards
-are recommended, `GB` standards mandatory. Standard texts were not opened; numbers below are
-as named on official pages.
+are recommended, `GB` standards mandatory. Standard texts were not opened; numbers and dates
+below are as shown on official pages.
 
 | Standard | Use | Named on |
 |---|---|---|
@@ -128,18 +128,18 @@ as named on official pages.
 | GB/T 42574-2023 Notice and consent | Consent design | [CAC Q&A, Jul 2026](https://www.cac.gov.cn/2026-07/24/c_1786638883119336.htm) |
 | Compliance audit requirements for personal information | Audit frequency and content | [CAC Q&A, Apr 2026](https://www.cac.gov.cn/2026-04/29/c_1779200509387274.htm) |
 | GB/T 20986-2023 Incident classification | Incident grading | [Incident Measures](https://www.cac.gov.cn/2025-09/15/c_1759583017717009.htm) art. 12 |
-
-- **`VERIFY:`** the classification and grading standard (commonly cited as GB/T 43697-2024,
-  with the important-data identification guide) and the classified protection baseline
-  (commonly cited as GB/T 22239-2019): the official standards pages need a browser and were not
-  read.
+| GB/T 43697-2024 Data classification and grading rules (from 1 October 2024) | Grading data, identifying important data | [SAMR standards search](https://std.samr.gov.cn/search/stdPage?q=GB%2FT+43697-2024&tid=) |
+| GB/T 22239-2019 Classified protection baseline requirements (from 1 December 2019) | MLPS controls | [SAMR standards search](https://std.samr.gov.cn/search/stdPage?q=GB%2FT+22239-2019&tid=) |
+| GB 46864-2025 Erasing information from electronic products (mandatory, from 1 January 2027) | Device data erasure | [SAMR standards search](https://std.samr.gov.cn/search/stdPage?q=%E7%94%B5%E5%AD%90%E4%BA%A7%E5%93%81%E4%BF%A1%E6%81%AF%E6%B8%85%E9%99%A4&tid=) |
+| GB 46859-2025 Safety requirements for children's watches (mandatory, from 1 January 2027) | Children's smartwatch makers | [SAMR standards search](https://std.samr.gov.cn/search/stdPage?q=GB+46859-2025&tid=) |
 
 ### Electronic product data erasure (mandatory standard)
 
 - **Status:** In force from **1 January 2027**.
-- **What:** "Data security technology: technical requirements for erasing information from
-  electronic products", approved 2 December 2025. Its stated aim is safe erasure in second-hand
-  phone, tablet and similar trading.
+- **What:** GB 46864-2025, "Data security technology: technical requirements for erasing
+  information from electronic products", published 2 December 2025. Its stated aim is safe
+  erasure in second-hand phone, tablet and similar trading.
 - **For a software product:** if you make or recycle devices, or ship device wipe tooling, get
-  the standard text. `VERIFY:` its number and the exact duties on manufacturers.
-- **Source:** [CAC release](https://www.cac.gov.cn/2025-12/13/c_1767269721368254.htm)
+  the standard text. `VERIFY:` the exact duties on manufacturers; the text was not read.
+- **Source:** [CAC release](https://www.cac.gov.cn/2025-12/13/c_1767269721368254.htm) ·
+  [SAMR standards search](https://std.samr.gov.cn/search/stdPage?q=%E7%94%B5%E5%AD%90%E4%BA%A7%E5%93%81%E4%BF%A1%E6%81%AF%E6%B8%85%E9%99%A4&tid=)

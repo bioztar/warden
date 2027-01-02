@@ -30,7 +30,7 @@ was read (Chinese and Portuguese are both official); summaries are ours. Amounts
 
 ## Cybersecurity Law (Law 13/2019)
 
-- **Status:** In force.
+- **Status:** In force: 180 days after publication on 24 June 2019 (art. 28).
 - **Scope:** public and private **operators of critical infrastructure** (art. 4); network
   operators have identity duties.
 - **Duties (private operators):** security unit and a Macao-resident chief with a deputy,

@@ -38,7 +38,7 @@ is authoritative. Law about AI is in [`EU-AI-Act`](https://github.com/bioztar/EU
 | When | What | Where |
 |---|---|---|
 | 1 January 2027 | Cumulative cross-border counts start again from zero | [cross-border](cross-border.md) |
-| 1 January 2027 | Mandatory standard on erasing data from electronic products applies | [data security](data-security.md#standards) |
+| 1 January 2027 | Mandatory standards apply: erasing data from electronic products (GB 46864-2025) and children's watches (GB 46859-2025) | [data security](data-security.md#standards) |
 | by 15 January 2027 | Yearly data-security assessment report: central-bank business (important data), banking and insurance | [sector rules](data-security.md#sector-rules) |
 | by end of January 2027 | Minors' personal-information audit report for 2026 | [minors](personal-information.md#minors) |
 | each year | Important-data risk assessment; file within 20 working days of finishing | [data security](data-security.md#important-data) |
@@ -102,11 +102,13 @@ All **Proposed**: no duty yet.
 - The Ministry of Public Security page for Order 176 refused automated access (HTTP 521); a
   local government copy was used.
 - The market regulator's page listing national standards effective 1 January 2027 refused
-  access (HTTP 403). `VERIFY:` whether other privacy or security standards (for example on
-  children's smartwatches) took effect that day.
+  access (HTTP 403). `VERIFY:` whether privacy or security standards other than the two in the
+  dates table took effect that day.
 - The MIIT page on the automotive export guide and the MIIT copy of the 2007 classified
   protection measures refused access (HTTP 403).
-- Standard texts and the national standards search pages (they need a browser).
+- Standard texts were not read; numbers, status and dates come from the SAMR standards search.
+- `VERIFY:` police-industry (GA/T) data-security standards that search results showed as
+  effective 1 June 2026; no official page for them was read.
 - Attachments in PDF: the standard contract, the audit forms for small controllers.
 - Sector rules for health, telecom consumer services, mapping and credit reporting, and local
   (provincial) data rules, were not covered.
