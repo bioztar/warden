@@ -20,7 +20,7 @@ dollars.
     (s. 26).
   - Direct marketing: notify and get consent before use (ss. 35C, 35E); written consent before
     giving data to others for their marketing (ss. 35J, 35K).
-- **Breach notification:** no statutory duty today; a mandatory one is proposed (below).
+- **Breach notification:** voluntary today; a mandatory duty is proposed (below).
 - **Transfers abroad:** s. 33, the transfer restriction, is **not in operation**.
 - **Penalties:** contravening an enforcement notice: fine at level 5 and 2 years, plus HK$1,000
   a day (higher on repeat) (s. 50A). Direct marketing without consent: up to HK$500,000 and
@@ -64,13 +64,33 @@ dollars.
 
 ## Proposed
 
-- **PDPO amendments** (**Proposed**): the government announced on 30 November 2026 that it
-  would consult the Legislative Council on 21 December 2026 on mandatory breach notification by
-  data users and processors, direct regulation of processors, administrative fines and
-  retention-period policies. No bill, thresholds, deadlines or amounts were found.
-  [Announcement](https://www.info.gov.hk/gia/general/202611/30/P2026113000386.htm)
+**PDPO amendments** (**Proposed**: a consultation paper to the Legislative Council panel for
+21 December 2026, no bill yet, so no duty). Announced on 30 November 2026. The paper proposes:
+
+- **Breach notification:** data users tell the Privacy Commissioner and affected people within
+  **48 hours** where there is a real risk of significant harm; processors tell the data user
+  without undue delay (paras. 15–16).
+- **Retention:** a written retention-period policy with maximum periods, told to people at or
+  before collection (para. 20).
+- **Processors:** regulated directly (para. 25).
+- **Administrative fines:** up to HK$8 million, or 10% of local annual turnover where that
+  turnover exceeds HK$80 million (para. 30).
+- **Automated decisions:** advance notice, a privacy impact assessment and a right not to be
+  subject to solely automated decisions with legal or similarly significant effect (para. 36).
+- **Definition:** personal data to cover identifiable, not only identified, individuals
+  (para. 38).
+- **For a software product:** nothing is due yet. A 48-hour breach path, processor breach
+  clauses and a dated retention schedule would meet the direction of travel.
+- **Source:** [government paper](https://www.legco.gov.hk/yr2026/english/panels/ca/papers/ca20261221cb2-1837-1-e.pdf) ·
+  [agenda](https://www.legco.gov.hk/yr2026/english/panels/ca/agenda/ca20261221.htm) ·
+  [announcement](https://www.info.gov.hk/gia/general/202611/30/P2026113000386.htm)
+
+The same paper says breach notification is voluntary today and that the Commissioner will issue
+a practical guide on collecting and retaining personal data in the first quarter of 2027
+(paras. 6, 10).
 
 ## Could not verify
 
 - The Privacy Commissioner's website answered automated requests with a bot challenge; it was
-  not bypassed. `VERIFY:` its breach guidance and what happened at the 21 December meeting.
+  not bypassed. `VERIFY:` its current breach guidance.
+- `VERIFY:` what the panel said on 21 December 2026; no minutes were read.

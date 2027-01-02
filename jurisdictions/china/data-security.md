@@ -136,10 +136,22 @@ below are as shown on official pages.
 | GB/T 42574-2023 Notice and consent | Consent design | [CAC Q&A, Jul 2026](https://www.cac.gov.cn/2026-07/24/c_1786638883119336.htm) |
 | Compliance audit requirements for personal information | Audit frequency and content | [CAC Q&A, Apr 2026](https://www.cac.gov.cn/2026-04/29/c_1779200509387274.htm) |
 | GB/T 20986-2023 Incident classification | Incident grading | [Incident Measures](https://www.cac.gov.cn/2025-09/15/c_1759583017717009.htm) art. 12 |
-| GB/T 43697-2024 Data classification and grading rules (from 1 October 2024) | Grading data, identifying important data | [SAMR standards search](https://std.samr.gov.cn/search/stdPage?q=GB%2FT+43697-2024&tid=) |
+| GB/T 43697-2024 Data classification and grading rules (from 1 October 2024) | Grading data (`ASSUMED:` also used to identify important data) | [SAMR standards search](https://std.samr.gov.cn/search/stdPage?q=GB%2FT+43697-2024&tid=) |
 | GB/T 22239-2019 Classified protection baseline requirements (from 1 December 2019) | MLPS controls | [SAMR standards search](https://std.samr.gov.cn/search/stdPage?q=GB%2FT+22239-2019&tid=) |
 | GB 46864-2025 Erasing information from electronic products (mandatory, from 1 January 2027) | Device data erasure | [SAMR standards search](https://std.samr.gov.cn/search/stdPage?q=%E7%94%B5%E5%AD%90%E4%BA%A7%E5%93%81%E4%BF%A1%E6%81%AF%E6%B8%85%E9%99%A4&tid=) |
 | GB 46859-2025 Safety requirements for children's watches (mandatory, from 1 January 2027) | Children's smartwatch makers | [SAMR standards search](https://std.samr.gov.cn/search/stdPage?q=GB+46859-2025&tid=) |
+
+Also found on the first result page of three searches (titles and dates only):
+
+| Standard | Status | Date |
+|---|---|---|
+| GB/T 47469-2026 Managing app personal-information processing on smart mobile terminals | In force, *voluntary* | 1 November 2026 |
+| YD/T 7524-2026 Telecom industry: protecting users' personal information, basic telecom services | In force, *voluntary* (`ASSUMED:` from the /T) | 1 January 2027 |
+| GB/T 20985.1-2026 and 20985.2-2026 Incident management | Adopted, not yet applying, *voluntary* | 1 February 2027 |
+| GB/T 35278-2026 Mobile terminal security; GB/T 37002-2026 Email system security | Adopted, not yet applying, *voluntary* | 1 February 2027 |
+
+([personal information search](https://std.samr.gov.cn/search/stdPage?q=%E4%B8%AA%E4%BA%BA%E4%BF%A1%E6%81%AF&tid=) ·
+[cybersecurity search](https://std.samr.gov.cn/search/stdPage?q=%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF&tid=))
 
 ### Electronic product data erasure (mandatory standard)
 

@@ -39,8 +39,10 @@ is authoritative. Law about AI is in [`EU-AI-Act`](https://github.com/bioztar/EU
 |---|---|---|
 | 1 January 2027 | Cumulative cross-border counts start again from zero | [cross-border](cross-border.md) |
 | 1 January 2027 | Mandatory standards apply: erasing data from electronic products (GB 46864-2025) and children's watches (GB 46859-2025) | [data security](data-security.md#standards) |
+| 1 January 2027 | Telecom industry standard YD/T 7524-2026 on users' personal information (*voluntary*) | [data security](data-security.md#standards) |
 | by 15 January 2027 | Yearly data-security assessment report: central-bank business (important data), banking and insurance | [sector rules](data-security.md#sector-rules) |
 | by end of January 2027 | Minors' personal-information audit report for 2026 | [minors](personal-information.md#minors) |
+| 1 February 2027 | Several recommended cybersecurity standards apply, including incident management (GB/T 20985) | [data security](data-security.md#standards) |
 | each year | Important-data risk assessment; file within 20 working days of finishing | [data security](data-security.md#important-data) |
 | by 15 December each year | Automotive important-data annual report | [sector rules](data-security.md#sector-rules) |
 
@@ -55,6 +57,11 @@ is authoritative. Law about AI is in [`EU-AI-Act`](https://github.com/bioztar/EU
 | Minors Online Protection Regulations | State Council | In force | 1 Jan 2024 | Online services, controllers, device makers | [cac](https://www.cac.gov.cn/2023-10/24/c_1699806932316206.htm) |
 | Network Data Security Management Regulations | State Council | In force | 1 Jan 2025 | Network data processors | [cac](https://www.cac.gov.cn/2024-09/30/c_1729384452307680.htm) |
 | Cybersecurity Review Measures | Rule | In force | 15 Feb 2022 | CII operators, large platforms | [cac](https://www.cac.gov.cn/2022-01/04/c_1642894602182845.htm) |
+| Classified protection (MLPS) Measures 2007, with CSL art. 23 | Rule | In force (`VERIFY:` text) | duty since 1 Jun 2017 | Network operators | [police copy](https://gat.xizang.gov.cn/bsfw_3269/bszn/wlaq/wlaqdjbh/201906/t20190611_170397.html) |
+| Children's Personal Information Provisions | Rule | In force | 1 Oct 2019 | Controllers of under-14s' data | [cac](https://www.cac.gov.cn/2019-08/23/c_1124913903.htm) |
+| Necessary Personal Information for Apps | Rule | In force | 1 May 2021 | App operators | [cac](https://www.cac.gov.cn/2021-03/22/c_1617990997054277.htm) |
+| CII Commercial Cryptography Use Provisions | Rule | In force | 1 Aug 2025 | CII operators | [cac](https://www.cac.gov.cn/2025-07/01/c_1753083518894995.htm) |
+| Minor-heavy platform identification measures | Rule | In force | 1 Apr 2026 | Large services used by minors | [cac](https://www.cac.gov.cn/2026-02/28/c_1774010730056867.htm) |
 | Vulnerability Management Provisions | Rule | In force | 1 Sep 2021 | Product providers, operators, researchers | [cac](https://www.cac.gov.cn/2021-07/13/c_1627761607640342.htm) |
 | Cross-border assessment, contract, flow rules | Rules | In force | 2022, 2023, 22 Mar 2024 | Exporters | [cross-border](cross-border.md) |
 | Compliance Audit Measures | Rule | In force | 1 May 2025 | Controllers | [cac](https://www.cac.gov.cn/2025-02/14/c_1741233507681519.htm) |
@@ -102,13 +109,13 @@ All **Proposed**: no duty yet.
 - The Ministry of Public Security page for Order 176 refused automated access (HTTP 521); a
   local government copy was used.
 - The market regulator's page listing national standards effective 1 January 2027 refused
-  access (HTTP 403). `VERIFY:` whether privacy or security standards other than the two in the
-  dates table took effect that day.
+  access (HTTP 403). The standards search shows ten results a query. `VERIFY:` whether privacy
+  or security standards beyond those found took effect that day.
 - The MIIT page on the automotive export guide and the MIIT copy of the 2007 classified
   protection measures refused access (HTTP 403).
 - Standard texts were not read; numbers, status and dates come from the SAMR standards search.
-- `VERIFY:` police-industry (GA/T) data-security standards that search results showed as
-  effective 1 June 2026; no official page for them was read.
+- `VERIFY:` police-industry data-security standards (including GA/T 2380, 2381, 2394 and
+  2395) that search results showed as effective 1 June 2026; no official page for them was read.
 - Attachments in PDF: the standard contract, the audit forms for small controllers.
 - Sector rules for health, telecom consumer services, mapping and credit reporting, and local
   (provincial) data rules, were not covered.
@@ -119,4 +126,6 @@ All **Proposed**: no duty yet.
   or app rules.
 - The 2027 legislative plans (NPC Standing Committee and State Council) for PIPL, DSL or
   telecom law changes.
-- Hong Kong PDPO bill; Taiwan's commencement order for the 2025 amendments.
+- Hong Kong: the PDPO bill (48-hour breach notice proposed) and the Commissioner's practical
+  guide due in the first quarter of 2027.
+- Taiwan's commencement order for the 2025 amendments.

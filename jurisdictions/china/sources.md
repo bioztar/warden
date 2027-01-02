@@ -84,6 +84,9 @@ was read).
 | https://std.samr.gov.cn/search/stdPage?q=GB%2FT+22239-2019&tid= | GB/T 22239-2019 current, from 1 December 2019 | zh |
 | https://std.samr.gov.cn/search/stdPage?q=%E7%94%B5%E5%AD%90%E4%BA%A7%E5%93%81%E4%BF%A1%E6%81%AF%E6%B8%85%E9%99%A4&tid= | GB 46864-2025, from 1 January 2027 | zh |
 | https://std.samr.gov.cn/search/stdPage?q=GB+46859-2025&tid= | GB 46859-2025, from 1 January 2027 | zh |
+| https://std.samr.gov.cn/search/stdPage?q=%E4%B8%AA%E4%BA%BA%E4%BF%A1%E6%81%AF&tid= | GB/T 47469-2026 and YD/T 7524-2026 (first result page) | zh |
+| https://std.samr.gov.cn/search/stdPage?q=%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF&tid= | Cybersecurity standards from 1 February 2027 (first result page) | zh |
+| https://std.samr.gov.cn/search/stdPage?q=%E6%95%B0%E6%8D%AE%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF&tid= | Data security standards search (first result page) | zh |
 | https://std.samr.gov.cn/gb/search/gbDetailed?id=E116673EA6C7A3B7E05397BE0A0AC6BF | Standards committee plan entry linked to the classified protection baseline | zh |
 
 ## Hong Kong
@@ -96,6 +99,8 @@ was read).
 | https://www.occics.gov.hk/en/ordinance/penalty/index.html | Cap. 653 penalties | en |
 | https://www.occics.gov.hk/en/industry/faq/index.html | Cap. 653 FAQ | en |
 | https://www.info.gov.hk/gia/general/202611/30/P2026113000386.htm | Proposed PDPO amendments | en |
+| https://www.legco.gov.hk/yr2026/english/panels/ca/agenda/ca20261221.htm | Panel agenda, 21 December 2026 | en |
+| https://www.legco.gov.hk/yr2026/english/panels/ca/papers/ca20261221cb2-1837-1-e.pdf | Government paper on PDPO amendment directions | en |
 | https://www.digitalpolicy.gov.hk/en/our_work/digital_infrastructure/mainland/gbacbdf/cross-boundary_data_flow/ | Bay Area standard contract | en |
 
 ## Macao
