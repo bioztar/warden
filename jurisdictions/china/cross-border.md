@@ -68,6 +68,10 @@ The art. 5 exemptions cover personal information only, never important data.
 - **Earlier contract or certification volumes** of the same year go into the assessment filing
   (January 2026 Q&A).
 - **Penalties:** under the Cybersecurity Law, DSL and PIPL (art. 18).
+- **For a software product:** keep a data-flow map (data, volumes, purpose, location, retention,
+  onward recipients) and the signed recipient agreement ready to file; log the expiry date and
+  open the extension task before the 60-working-day window; alert on changes that force a new
+  filing.
 - **Source:** [Measures](https://www.cac.gov.cn/2022-07/07/c_1658811536396503.htm) ·
   [January 2026 Q&A](https://www.cac.gov.cn/2026-01/30/c_1771505108953002.htm)
 
@@ -79,6 +83,9 @@ The art. 5 exemptions cover personal information only, never important data.
   with the provincial office within 10 working days** (art. 7); redo on changes (art. 8).
 - **Thresholds:** use the table above; the 2023 thresholds in art. 4 are overtaken by the 2024
   Provisions.
+- **For a software product:** gate the export until the impact assessment is done and the
+  contract is in effect; set a 10-working-day filing task; reopen it when purpose, data or
+  recipient changes.
 - **Source:** [Measures and contract](https://www.cac.gov.cn/2023-02/24/c_1678884830036813.htm)
 
 ## Certification
@@ -91,6 +98,9 @@ The art. 5 exemptions cover personal information only, never important data.
   (art. 7). Certificate valid 3 years; renew 6 months before expiry (art. 8).
 - **Bodies:** named in the CAC's September 2026 Q&A, which says certification also can be used
   to show compliance at any volume (it does not replace a required assessment).
+- **For a software product:** record the notice, separate consent and impact assessment before
+  the first transfer; a foreign vendor needs its China entity or representative to apply; diary
+  the renewal 6 months before expiry.
 - **Source:** [Measures](https://www.cac.gov.cn/2025-10/17/c_1762449728720008.htm) ·
   [September 2026 Q&A](https://www.cac.gov.cn/2026-09/11/c_1790876549989064.htm)
 

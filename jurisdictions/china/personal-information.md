@@ -153,6 +153,9 @@ over networks, including list-style disclosure of data and recipients (arts. 21â
   consent with a refusal option (arts. 9â€“10); encrypted storage (art. 13); staff access approved
   and logged (art. 15); security assessment before entrusting or transferring (arts. 16â€“17);
   report serious leaks at once and tell children and guardians (art. 21).
+- **For a software product:** an under-14 flag that switches on guardian consent with a refusal
+  path, encrypted storage, approval and logging for staff access, and a guardian notification
+  template for leaks.
 - **Source:** [Provisions](https://www.cac.gov.cn/2019-08/23/c_1124913903.htm)
 
 ### Which platforms count as minor-heavy
@@ -163,6 +166,8 @@ over networks, including list-style disclosure of data and recipients (arts. 21â
   (art. 6). "Major influence" is judged on listed factors (art. 7).
 - **Duty:** assess yourself and apply with a self-assessment report; if notified, file within
   20 working days (arts. 9â€“10).
+- **For a software product:** count registered and monthly active minors (for child-directed
+  services, all users) and alert well before the thresholds.
 - **Source:** [identification measures](https://www.cac.gov.cn/2026-02/28/c_1774010730056867.htm)
 
 ## Measures for the Security Management of Facial Recognition Technology
@@ -203,6 +208,9 @@ over networks, including list-style disclosure of data and recipients (arts. 21â
   (art. 18).
 - **What does not:** breach response and notification (art. 16); separate consent for sensitive
   data (art. 7) and export (art. 10). Special audit rules for minors' data still apply (art. 13).
+- **For a software product:** below 100,000 people, use the short rules and form-based impact
+  assessment, but keep the breach workflow and separate-consent toggles; alert before the count
+  reaches 100,000.
 - **Source:** [Order 25](https://www.cac.gov.cn/2026-07/24/c_1786638889704872.htm)
 
 ## Mobile apps
@@ -211,4 +219,6 @@ over networks, including list-style disclosure of data and recipients (arts. 21â
   1 May 2021, art. 7): an app may not refuse its basic functions to a user who declines data
   that is not necessary (art. 4).
   [Source](https://www.cac.gov.cn/2021-03/22/c_1617990997054277.htm)
+- **For a software product:** basic functions must work when a user refuses non-essential data
+  or permissions; keep the optional ones separately switchable.
 - **Proposed:** see [index](index.md#proposed-or-pending) (app and SDK collection rules).

@@ -117,6 +117,9 @@ here are our own and unofficial. Money is in renminbi (RMB).
   than 1 million users** must file before listing abroad (art. 7). The office decides within
   10 working days whether to review; initial review 30 working days, extendable by 15
   (arts. 9, 11).
+- **For a software product:** suppliers to CII operators should expect cooperation clauses and a
+  wait while a purchase is reviewed; a consumer platform should alert before 1 million users if
+  a foreign listing is planned.
 - **Source:** [Measures](https://www.cac.gov.cn/2022-01/04/c_1642894602182845.htm)
 
 ## Incident reporting
@@ -183,5 +186,7 @@ here are our own and unofficial. Money is in renminbi (RMB).
   testing.
 - **First product class:** consumer networked cameras (catalogue and rules issued June 2026).
   A second catalogue is a draft.
+- **For a software product:** nothing is required. Camera makers who opt in: no weak or
+  universal default passwords, a vulnerability process and software updates from level 1.
 - **Source:** [Measures](https://www.cac.gov.cn/2026-04/10/c_1777558393316312.htm) ·
   [first catalogue](https://www.cac.gov.cn/2026-06/18/c_1783525604615337.htm)
