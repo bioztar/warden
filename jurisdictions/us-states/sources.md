@@ -90,6 +90,17 @@ Official pages. Every row below was opened on **2 January 2027** and is in **Eng
 | https://app.leg.wa.gov/RCW/default.aspx?cite=19.86.090 | Private action and treble cap |
 | https://app.leg.wa.gov/RCW/default.aspx?cite=19.86.140 | Civil penalties |
 
+## Illinois
+
+| URL | What it proves |
+|---|---|
+| https://www.illinoiscourts.gov/Resources/f71510f1-fb2a-43d8-ba14-292c8009dfd9/123186.pdf | BIPA §§10, 15(b), 20; no further harm needed |
+| https://www.govinfo.gov/content/pkg/USCOURTS-ca7-25-02185/pdf/USCOURTS-ca7-25-02185-0.pdf | 2024 amendment, retroactivity, Cothron |
+| https://www.govinfo.gov/content/pkg/USCOURTS-ilnd-1_20-cv-04241/pdf/USCOURTS-ilnd-1_20-cv-04241-2.pdf | §15(a) text |
+| https://www.govinfo.gov/content/pkg/USCOURTS-cand-5_20-cv-04696/pdf/USCOURTS-cand-5_20-cv-04696-4.pdf | §15(c) text |
+| https://www.govinfo.gov/content/pkg/USCOURTS-ilnd-1_19-cv-01306/pdf/USCOURTS-ilnd-1_19-cv-01306-0.pdf | §15(d)-(e) text |
+| https://www.govinfo.gov/content/pkg/USCOURTS-ilsd-3_23-cv-02964/pdf/USCOURTS-ilsd-3_23-cv-02964-0.pdf | §25(e) exception |
+
 ## Pages that refused or did not answer
 
 Nothing was worked around. Each is a lead for the next check.
