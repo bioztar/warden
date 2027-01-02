@@ -120,6 +120,16 @@ Official pages. Every row below was opened on **2 January 2027** and is in **Eng
 | https://www.govinfo.gov/content/pkg/USCOURTS-ca6-25-05660/pdf/USCOURTS-ca6-25-05660-0.pdf | Tennessee minors law |
 | https://governor.nebraska.gov/gov-pillens-bill-protect-kids-online-passes | Nebraska design code passage |
 
+## Data brokers
+
+| URL | What it proves |
+|---|---|
+| https://dfr.oregon.gov/business/licensing/data-broker-registry/pages/index.aspx | Oregon registration, fee, start |
+| https://legislature.vermont.gov/statutes/section/09/062/02430 | Vermont definitions |
+| https://legislature.vermont.gov/statutes/section/09/062/02446 | Vermont registration from 1 Jan 2027 |
+| https://legislature.vermont.gov/statutes/section/09/062/02447 | Vermont security duty |
+| https://legislature.vermont.gov/statutes/section/09/062/02435 | Vermont breach notice |
+
 ## Pages that refused or did not answer
 
 Nothing was worked around. Each is a lead for the next check.
