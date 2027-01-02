@@ -57,6 +57,17 @@ it). All are in English.
 | https://cppa.ca.gov/regulations/pdf/data_broker_drop_reg_eff_20270101.pdf | DROP regulations and fees |
 | https://oag.ca.gov/privacy/databreach/reporting | Breach sample filing with Attorney General |
 
+## Texas and Virginia
+
+| URL | What it proves |
+|---|---|
+| https://tcss.legis.texas.gov/resources/BC/htm/BC.503.htm | Biometric identifiers |
+| https://tcss.legis.texas.gov/resources/BC/htm/BC.509.htm | Minors and digital services |
+| https://tcss.legis.texas.gov/resources/BC/htm/BC.510.htm | Data brokers |
+| https://tcss.legis.texas.gov/resources/BC/htm/BC.521.htm | Security and breach notice |
+| https://law.lis.virginia.gov/vacode/title18.2/chapter6/section18.2-186.6/ | Virginia breach notice |
+| https://law.lis.virginia.gov/vacode/title1/chapter2/section1-214/ | Default effective date of acts |
+
 ## Pages that refused or did not answer
 
 Nothing was worked around. Each is a lead for the next check.
