@@ -130,12 +130,31 @@ Official pages. Every row below was opened on **2 January 2027** and is in **Eng
 | https://legislature.vermont.gov/statutes/section/09/062/02447 | Vermont security duty |
 | https://legislature.vermont.gov/statutes/section/09/062/02435 | Vermont breach notice |
 
+## Breach notification
+
+| URL | What it proves |
+|---|---|
+| https://www.cga.ct.gov/current/pub/chap_669.htm | Connecticut §36a-701b (2026 supplement also opened: no later change there) |
+| https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0501/Sections/0501.171.html | Florida §501.171 |
+| https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-3504&enactments=false | Maryland §14-3504 |
+| https://www.revisor.mn.gov/statutes/cite/325E.61 | Minnesota §325E.61 |
+
 ## Pages that refused or did not answer
 
 Nothing was worked around. Each is a lead for the next check.
 
 | URL | Result |
 |---|---|
+| https://delcode.delaware.gov/title6/c012b/index.html | 403 |
+| https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_75/GS_75-65.html | 403 |
+| https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=HTM&SessYr=2005&ActNum=0094.&SessInd=0 | 403 |
+| https://codes.ohio.gov/ohio-revised-code/section-1349.19 | timed out |
+| https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-445-72 | did not connect |
+| https://law.georgia.gov/consumers/data-breach | 404 |
+| https://www.ilga.gov/legislation/ILCS/ilcs3.asp?ActID=3004&ChapterID=57 | timed out |
+| https://www.ilga.gov/Legislation/publicacts/view/103-0769 | timed out |
+| https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB504.pdf | timed out |
+| https://olis.oregonlegislature.gov/liz/2023r1/Downloads/MeasureDocument/HB2052/Enrolled | timed out |
 | https://leginfo.legislature.ca.gov/ (code display pages) | 403 |
 | https://gencourt.state.nh.us/rsa/html/LII/507-H/507-H-mrg.htm | 403 |
 | https://www.doj.nh.gov/bureaus/consumer-protection-antitrust-bureau/data-privacy-unit | 403 |
