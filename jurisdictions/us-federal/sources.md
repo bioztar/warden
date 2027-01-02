@@ -122,6 +122,22 @@ the Federal Register and US Code are the official publications. US Code sections
 | https://www.whitehouse.gov/wp-content/uploads/2026/01/M-26-05-Adopting-a-Risk-based-Approach-to-Software-and-Hardware-Security.pdf | Attestation memos rescinded |
 | https://www.federalregister.gov/documents/2026/06/23/2026-12559 | Proposed FAR part 40 and CUI rule |
 
+## Connected devices and vehicles
+
+| URL | What it supports |
+|---|---|
+| https://www.govinfo.gov/content/pkg/BILLS-119hr8730enr/html/BILLS-119hr8730enr.htm | Connected Vehicle Security Act (enrolled text) |
+| https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/ | H.R. 8730 listed as signed |
+| https://www.ecfr.gov/current/title-15/part-791 | Connected vehicle rule |
+| https://www.federalregister.gov/documents/2025/01/16/2025-00592 | Rule effective date |
+| https://www.ecfr.gov/current/title-47/part-8 | Cyber Trust Mark program rules |
+| https://www.federalregister.gov/documents/2026/11/23/2026-23812 | Proposed program details |
+| https://www.federalregister.gov/documents/2026/09/11/2026-18535 | Covered equipment authorisation rule |
+| https://www.govinfo.gov/link/uscode/15/278g-3c | Vulnerability disclosure guidelines |
+| https://www.govinfo.gov/link/uscode/15/278g-3e | Agency IoT procurement prohibition |
+| https://www.govinfo.gov/link/uscode/21/360n-2 | Cyber device requirements |
+| https://www.federalregister.gov/documents/2025/06/27/2025-11669 | FDA premarket guidance announcement |
+
 ## Data transfers, foreign access and surveillance
 
 | URL | What it supports |
