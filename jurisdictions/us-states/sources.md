@@ -1,0 +1,67 @@
+<!-- last checked: 2027-01-02 -->
+# Sources: US states
+
+Official pages opened on 2 January 2027 (or, where noted, on the session date that followed
+it). All are in English.
+
+## Comprehensive privacy laws
+
+| State | URL | What it proves |
+|---|---|---|
+| Virginia | https://law.lis.virginia.gov/vacodefull/title59.1/chapter53/ | Code §59.1-575 to 59.1-585 |
+| Virginia | https://legacylis.virginia.gov/cgi-bin/legp604.exe?212+ful+CHAP0035 | Act effective 1 Jan 2023 |
+| Connecticut | https://www.cga.ct.gov/current/pub/chap_743jj.htm | Gen. Stat. ch. 743jj |
+| Connecticut | https://www.cga.ct.gov/2026/sup/chap_743jj.htm | 2026 supplement |
+| Connecticut | https://www.cga.ct.gov/2025/ACT/PA/PDF/2025PA-00113-R00SB-01295-PA.PDF | P.A. 25-113 amendments (1 Jul 2026) |
+| Connecticut | https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00064-R00SB-00004-PA.PDF | P.A. 26-64: data brokers, geolocation sale ban |
+| Connecticut | https://www.cga.ct.gov/current/pub/chap_735a.htm | Unfair trade practice penalties |
+| Utah | https://le.utah.gov/xcode/Title13/Chapter61/C13-61_2022050420231231.pdf | Code ch. 13-61, incl. motor-vehicle part |
+| Iowa | https://www.legis.iowa.gov/docs/code/715D.pdf | Code ch. 715D |
+| Iowa | https://www.legis.iowa.gov/docs/publications/iactc/90.1/CH0017.pdf | 2023 Acts ch. 17, effective date |
+| Texas | https://tcss.legis.texas.gov/resources/BC/htm/BC.541.htm | Bus. & Com. Code ch. 541 |
+| Texas | https://capitol.texas.gov/tlodocs/88R/billtext/html/HB00004F.htm | HB 4 effective dates |
+| Oregon | https://www.doj.state.or.us/consumer-protection/for-businesses/privacy-law-faqs-for-businesses/ | Attorney General FAQ (statute site did not respond) |
+| Montana | https://mca.legmt.gov/bills/mca/title_0300/chapter_0140/part_0280/sections_index.html | MCA title 30, ch. 14, part 28 and its sections |
+| Delaware | https://delcode.delaware.gov/title6/c012d/index.html | 6 Del. C. ch. 12D, both versions |
+| Delaware | https://delcode.delaware.gov/title6/c025/sc02/index.html | §2522 penalties |
+| Delaware | https://legis.delaware.gov/BillDetail/140388 | Original act effective 1 Jan 2025 |
+| Nebraska | https://protectthegoodlife.nebraska.gov/data-privacy-homepage | Attorney General summary, scope |
+| Nebraska | https://protectthegoodlife.nebraska.gov/rights-consumers | Rights |
+| Nebraska | https://protectthegoodlife.nebraska.gov/controller-responsibilities | Duties |
+| Minnesota | https://www.revisor.mn.gov/statutes/cite/325M/full | Stat. ch. 325M |
+| Minnesota | https://www.revisor.mn.gov/laws/2024/0/121/ | 2024 c.121, effective date |
+| Maryland | https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4702&enactments=false | §14-4702 (also 4705, 4707, 4713, 4714, and §13-410) |
+| Maryland | https://mgaleg.maryland.gov/2024RS/Chapters_noln/CH_455_sb0541e.pdf | Effective and application dates |
+| Kentucky | https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=39092 | KRS 367.3611 to 367.3629 |
+| Oklahoma | https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB546%20ENR.PDF | Enrolled SB 546 |
+| Louisiana | https://www.legis.la.gov/legis/ViewDocument.aspx?d=1480202 | Act 502 (SB 386) |
+| Alabama | https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf | Enrolled HB 351 |
+| Vermont | https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT145/ACT145%20As%20Enacted.pdf | Act 145 (S.71) |
+| Vermont | https://legislature.vermont.gov/statutes/section/09/063/02461 | Consumer protection penalties |
+| Florida | https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0501/Sections/0501.702.html | §501.702 (also .703, .705, .72) |
+| Colorado | https://leg.colorado.gov/bills/sb21-190 | Bill summary of the Colorado Privacy Act |
+| Colorado | https://leg.colorado.gov/bills/sb24-041 | Minors' amendments |
+| Colorado | https://leg.colorado.gov/bills/hb24-1130 | Biometric amendments |
+| Colorado | https://leg.colorado.gov/bills/sb25-276 | Sensitive-data amendments |
+| Colorado | https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12259 | 4 CCR 904-3, Colorado Privacy Act Rules |
+
+## Pages that refused or did not answer
+
+Nothing was worked around. Each is a lead for the next check.
+
+| URL | Result |
+|---|---|
+| https://gencourt.state.nh.us/rsa/html/LII/507-H/507-H-mrg.htm | 403 |
+| https://www.doj.nh.gov/bureaus/consumer-protection-antitrust-bureau/data-privacy-unit | 403 |
+| https://publications.tnsosfiles.com/acts/113/pub/pc0408.pdf | 403 |
+| https://www.tn.gov/attorneygeneral/news/2025/4/30/pr25-25.html | 403 |
+| https://pub.njleg.state.nj.us/Bills/2022/PL23/266_.PDF | timed out |
+| https://dca.njoag.gov/enforcement-unit/new-jersey-data-privacy-law-faqs/ | 403 |
+| https://nebraskalegislature.gov/laws/statutes.php?statute=87-1101 | timed out |
+| https://webserver.rilegislature.gov/Statutes/TITLE6/6-48.1/INDEX.htm | timed out |
+| https://riag.ri.gov/ | 403 |
+| https://iga.in.gov/ic/2026/Title_24/Article_15.pdf | script-only shell, no text |
+| https://www.oregonlegislature.gov/bills_laws/ors/ors646a.html | timed out |
+| https://dojmt.gov/office-of-consumer-protection/consumer-data-privacy/ | 403 |
+| https://content.leg.colorado.gov/sites/default/files/2021a_190_signed.pdf | empty challenge page (202) |
+| https://coag.gov/resources/colorado-privacy-act/ | empty challenge page (202) |
