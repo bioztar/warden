@@ -14,19 +14,27 @@ transfer (`ASSUMED:` from the broad definitions; check the specific case).
   year** (arts. 5, 7, 8). The count **restarted on 1 January 2027**. Important data is not part
   of the personal-information counts (art. 5).
 
-| Situation (not a CII operator unless stated) | Route | Article |
+**Check the exemptions first.** They override the assessment and contract rows (arts. 7 and 8,
+closing sentences), and all of them except the 100,000 allowance are also open to CII operators.
+
+| Exemption (no assessment, contract or certification) | CII operators too? | Article |
 |---|---|---|
-| Trade, transport, research, manufacturing or marketing data with no personal or important data | none | 3 |
-| Personal data collected abroad, processed in China and sent back, with no China data added | none | 4 |
-| Needed for a contract with the individual (shopping, delivery, payment, account opening, booking, visa, exams) | none | 5(1) |
-| Cross-border HR under lawful employment rules or collective contracts | none | 5(2) |
-| Emergency to protect life, health or property | none | 5(3) |
-| Fewer than 100,000 people this year, no sensitive data | none | 5(4) |
-| Data outside a free trade zone negative list (zone processors) | none | 6 |
-| 100,000 to under 1 million people (no sensitive), or sensitive data of under 10,000 | standard contract **or** certification | 8 |
-| 1 million or more people, or sensitive data of 10,000 or more | **security assessment** | 7(2) |
-| Any important data | **security assessment** | 7(2) |
-| CII operator sending any personal information or important data | **security assessment** | 7(1) |
+| Trade, transport, research, manufacturing or marketing data with no personal or important data | yes | 3 |
+| Personal data collected abroad, processed in China and sent back, with no China personal or important data added | yes | 4 |
+| Personal data needed for a contract with the individual (shopping, delivery, payment, account opening, booking, visa, exams) | yes | 5(1) |
+| Employee data needed for cross-border HR under lawful employment rules and collective contracts | yes | 5(2) |
+| Personal data in an emergency to protect life, health or property | yes | 5(3) |
+| Fewer than 100,000 people this year, no sensitive data | **no** | 5(4) |
+| Data outside a free trade zone negative list (zone processors) | yes | 6 |
+
+The art. 5 exemptions cover personal information only, never important data.
+
+| If no exemption applies | Route | Article |
+|---|---|---|
+| Not a CII operator: 100,000 to under 1 million people (no sensitive), or sensitive data of under 10,000 | standard contract **or** certification | 8 |
+| Not a CII operator: 1 million or more people, or sensitive data of 10,000 or more | **security assessment** | 7(2) |
+| Not a CII operator: important data | **security assessment** | 7(2) |
+| CII operator: any personal information or important data | **security assessment** | 7(1) |
 
 - Exemption from the three mechanisms does **not** remove PIPL notice, separate consent (where
   consent is the basis) and the impact assessment (art. 10), or data-security duties and

@@ -93,8 +93,9 @@ here are our own and unofficial. Money is in renminbi (RMB).
     incidents (art. 18); prefer secure and trustworthy products and pass security review when
     national security may be affected (art. 19); security and confidentiality agreements with
     suppliers (art. 20).
-  - Personal information and important data stored in China; export only after security
-    assessment (Cybersecurity Law art. 39).
+  - Personal information and important data stored in China; export needs a security
+    assessment unless laws or regulations provide otherwise (Cybersecurity Law art. 39; see
+    the [exemptions](cross-border.md#which-route-applies)).
   - Anyone: **no vulnerability scanning or penetration testing of CII without approval or the
     operator's authorisation** (Regulations art. 31).
 - **Cryptography:** the CII Commercial Cryptography Use Provisions (from 1 August 2025) require

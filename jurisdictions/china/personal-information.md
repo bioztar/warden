@@ -27,7 +27,10 @@ Money is in renminbi (RMB).
     (art. 59).
   - **Separate consent** is needed to give data to another controller (art. 23), to publish it
     (art. 25), to use public-space image or identity capture for other purposes (art. 26), to
-    process sensitive data (art. 29) and to send data abroad (art. 39).
+    process sensitive data (art. 29) and to send data abroad (art. 39). For export, CAC's
+    July 2026 Q&A says that where the legal basis is one other than consent (art. 13(1)(2)–(7))
+    you must still give notice but need not obtain consent
+    ([Q&A](https://www.cac.gov.cn/2026-07/24/c_1786638883119336.htm)).
   - Automated decisions: transparent and fair, no unreasonable price discrimination; a
     non-personalised option or easy opt-out for marketing; explanation and refusal right for
     decisions with major effect (art. 24).
@@ -91,8 +94,9 @@ over networks, including list-style disclosure of data and recipients (arts. 21�
     many people, or an incident affecting 1 million people (or 100,000 for sensitive data)
     (art. 5). You pay, meet the deadline, send the signed report, fix findings and report the
     fix within 15 working days (arts. 8–11).
-  - One firm and one audit lead may not audit the same target more than three times in a row
-    (art. 15).
+  - One firm (with its affiliates) and one audit lead may not audit the same target "three or
+    more times in a row" (不得连续三次以上, art. 15); plan to rotate after two (`ASSUMED:` the
+    usual reading of 以上, which includes the number).
 - **Frequency below 10 million (guidance, *voluntary*):** a CAC Q&A of April 2026, citing a
   national standard, gives every 3 or 4 years for more than 1 million and up to 10 million
   people, and every 5 years up to 1 million. The same Q&A counts people currently held,

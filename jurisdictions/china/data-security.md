@@ -87,8 +87,10 @@ Network Data Regulations art. 19) belong in
 
 - **Status:** In force since 20 August 2026 (art. 25).
 - **Duties:** important-data processors assess **yearly**, and again on major changes; others
-  are encouraged to every 3 years (art. 5). Own staff or an assessor; no subcontracting by the
-  assessor and no more than three consecutive annual assessments by one firm (arts. 7, 11, 12).
+  are encouraged to at least every 3 years (art. 5). Own staff or an assessor; no
+  subcontracting by the assessor, and one firm (with its affiliates) may not do "3 or more"
+  consecutive annual assessments (连续3次以上) of the same processor (arts. 7, 11, 12;
+  `ASSUMED:` 以上 includes the number, so rotate after two).
   Keep reports 3 years (art. 15). File within **20 working days** of finishing (art. 16). The
   authority may order a certified assessor on serious risk or a major leak; you give access to
   systems and logs and report fixes within 15 working days (arts. 17–18).
