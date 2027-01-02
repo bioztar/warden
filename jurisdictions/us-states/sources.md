@@ -68,6 +68,8 @@ it). All are in English.
 | https://law.lis.virginia.gov/vacode/title18.2/chapter6/section18.2-186.6/ | Virginia breach notice |
 | https://law.lis.virginia.gov/vacode/title1/chapter2/section1-214/ | Default effective date of acts |
 
+| https://leg.colorado.gov/bills/hb18-1128 | Colorado security, disposal and breach act summary |
+
 ## Pages that refused or did not answer
 
 Nothing was worked around. Each is a lead for the next check.
