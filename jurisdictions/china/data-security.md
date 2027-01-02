@@ -71,6 +71,11 @@ Network Data Regulations art. 19) belong in
 - **Penalties:** arts. 55–57. Examples: up to RMB 1 million for many processor and platform
   duties if not corrected or serious (art. 55); up to RMB 10 million for skipping national
   security review (art. 56); up to RMB 2 million for important-data duty failures (art. 57).
+- **For a software product:** encryption, backup and access control by default; a public
+  complaints channel; a one-place privacy notice with data, purposes and recipients as lists;
+  account-closure deletion and portability jobs; three-year records of sharing and entrusting;
+  a recommendation off-switch and tag deletion for platforms; a 24-hour path for product flaws
+  that affect national security or the public interest.
 - **Source:** [Regulations](https://www.cac.gov.cn/2024-09/30/c_1729384452307680.htm)
 
 ## Important data
