@@ -45,12 +45,25 @@ it). All are in English.
 | Colorado | https://leg.colorado.gov/bills/sb25-276 | Sensitive-data amendments |
 | Colorado | https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12259 | 4 CCR 904-3, Colorado Privacy Act Rules |
 
+## California
+
+| URL | What it proves |
+|---|---|
+| https://cppa.ca.gov/regulations/pdf/20270101_ccpa_statute.pdf | CCPA as effective 1 Jan 2027 |
+| https://cppa.ca.gov/regulations/pdf/ccpa_regs_coic.pdf | CCPA Regulations, effective 29 Oct 2026 |
+| https://cppa.ca.gov/regulations/cpi_adjustment.html | 2027-2028 thresholds and fines |
+| https://cppa.ca.gov/regulations/ | Rulemaking status and comment periods |
+| https://cppa.ca.gov/regulations/pdf/data_broker_reg_delete_act_statute_eff_20270101.pdf | Delete Act text |
+| https://cppa.ca.gov/regulations/pdf/data_broker_drop_reg_eff_20270101.pdf | DROP regulations and fees |
+| https://oag.ca.gov/privacy/databreach/reporting | Breach sample filing with Attorney General |
+
 ## Pages that refused or did not answer
 
 Nothing was worked around. Each is a lead for the next check.
 
 | URL | Result |
 |---|---|
+| https://leginfo.legislature.ca.gov/ (code display pages) | 403 |
 | https://gencourt.state.nh.us/rsa/html/LII/507-H/507-H-mrg.htm | 403 |
 | https://www.doj.nh.gov/bureaus/consumer-protection-antitrust-bureau/data-privacy-unit | 403 |
 | https://publications.tnsosfiles.com/acts/113/pub/pc0408.pdf | 403 |
