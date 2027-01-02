@@ -30,7 +30,7 @@ transfer (`ASSUMED:` from the broad definitions; check the specific case).
 
 - Exemption from the three mechanisms does **not** remove PIPL notice, separate consent (where
   consent is the basis) and the impact assessment (art. 10), or data-security duties and
-  incident reporting to the provincial cyberspace office (art. 11).
+  incident reporting to the cyberspace office at provincial level or above (art. 11).
 - The Network Data Regulations art. 35 list the same gateways, plus performance of a legal duty.
   For **small controllers** (under 100,000 people), Order 25 art. 10 lists the exemptions,
   including legal duties.
@@ -82,7 +82,7 @@ transfer (`ASSUMED:` from the broad definitions; check the specific case).
   certification body, foreign controllers through their China entity or representative
   (art. 7). Certificate valid 3 years; renew 6 months before expiry (art. 8).
 - **Bodies:** named in the CAC's September 2026 Q&A, which says certification also can be used
-  to show compliance at any volume.
+  to show compliance at any volume (it does not replace a required assessment).
 - **Source:** [Measures](https://www.cac.gov.cn/2025-10/17/c_1762449728720008.htm) ·
   [September 2026 Q&A](https://www.cac.gov.cn/2026-09/11/c_1790876549989064.htm)
 

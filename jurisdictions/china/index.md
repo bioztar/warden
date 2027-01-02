@@ -13,9 +13,10 @@ is authoritative. Law about AI is in [`EU-AI-Act`](https://github.com/bioztar/EU
   the Network Data Security Management Regulations adding detail since 2025.
 - PIPL reaches abroad: selling to, or analysing the behaviour of, people in China is enough.
 - There is no "legitimate interests" basis; many steps need **separate** consent.
-- Sending personal data abroad is free of filings below 100,000 people a year (no sensitive
-  data); above that, or with sensitive or important data, a contract, certification or
-  government assessment is needed.
+- For firms that are not critical infrastructure operators, sending personal data abroad needs
+  no filing below 100,000 people a year if no sensitive or important data is included; above
+  that, or with sensitive or important data, a contract, certification or government
+  assessment is generally needed (exemptions in [cross-border](cross-border.md)).
 - Incidents graded "larger" or worse must be reported within **4 hours** (1 hour for critical
   infrastructure) since November 2025.
 - Near-term: year-counters for exports restarted on 1 January; minors' audit reports are due by

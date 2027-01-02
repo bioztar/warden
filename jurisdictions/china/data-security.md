@@ -69,8 +69,8 @@ Network Data Regulations art. 19) belong in
   (art. 44), cross-border risk measures (art. 45), no deceptive or discriminatory use of data
   and rules (art. 46).
 - **Penalties:** arts. 55–57. Examples: up to RMB 1 million for many processor and platform
-  duties (art. 55); up to RMB 10 million for skipping national security review (art. 56); up to
-  RMB 2 million for important-data duty failures (art. 57).
+  duties if not corrected or serious (art. 55); up to RMB 10 million for skipping national
+  security review (art. 56); up to RMB 2 million for important-data duty failures (art. 57).
 - **Source:** [Regulations](https://www.cac.gov.cn/2024-09/30/c_1729384452307680.htm)
 
 ## Important data
@@ -104,7 +104,7 @@ These sit on top of the laws above. Check the sector before selling into it.
 |---|---|---|---|---|
 | Central-bank business areas | PBOC Data Security Measures, Order 2025 No. 3 | In force from 30 June 2025 (art. 56) | Three data grades (art. 9); API and front-gateway inventory and testing (art. 36); important-data processors file a yearly assessment **by 15 January** (art. 42) | [gov.cn](https://www.gov.cn/zhengce/202606/content_7072643.htm) |
 | Central-bank business areas, incidents | PBOC Cybersecurity Incident Reporting Measures | In force from 1 August 2025 | Larger incidents: short report in 1 hour, full report in 24 hours; major ones: progress every 2 hours, review within 10 working days | [Wuhan government explainer](https://jrj.wuhan.gov.cn/ztzl_57/xyrd/yxy/202506/t20250604_2590422.shtml) (`VERIFY:` against the rule text) |
-| Banking and insurance | NFRA Data Security Measures (金规〔2024〕24号) | In force | Incident: report in 2 hours, written report in 24 hours, updates every 2 hours, review in 5 working days (art. 69); report bulk sensitive-data sharing or entrusting 20 working days before signing (art. 73); yearly assessment **by 15 January** (art. 74) | [nfra.gov.cn](https://www.nfra.gov.cn/chinese/OFFICE/PDF/1192308.pdf) |
+| Banking and insurance | NFRA Data Security Measures (金规〔2024〕24号) | In force | Incident: report in 2 hours, written report in 24 hours, review within 5 working days of closing; especially major incidents also need updates every 2 hours (art. 69); report bulk sensitive-data sharing or entrusting 20 working days before signing (art. 73); yearly assessment **by 15 January** (art. 74) | [nfra.gov.cn](https://www.nfra.gov.cn/chinese/OFFICE/PDF/1192308.pdf) |
 | Industry, telecom, radio | MIIT Data Security Measures (trial) | In force | File catalogues of important and core data with the local regulator; update within 3 months of a 30% change (art. 12); export needs assessment where law requires local storage (art. 21) | [gov.cn](https://app.www.gov.cn/govdata/gov/202212/14/495298/article.html) |
 | Automotive | Several Provisions on Automotive Data Security (trial) | In force from 1 October 2021 (art. 19) | Important data stored in China, export only after assessment (art. 11); yearly report **by 15 December** (art. 13) | [cac.gov.cn](https://www.cac.gov.cn/2021-08/20/c_1631049984897667.htm) |
 

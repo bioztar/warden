@@ -32,7 +32,8 @@ here are our own and unofficial. Money is in renminbi (RMB).
 - **Penalties (art. 61, operators):** warning and RMB 10,000–50,000; if uncorrected or harmful,
   RMB 50,000–500,000; large data leaks or partial loss of critical infrastructure functions,
   RMB 500,000–2 million; loss of main functions, **RMB 2–10 million**, with persons up to
-  RMB 1 million. Product breaches: RMB 50,000–500,000 (art. 62). Unlawful content handling:
+  RMB 1 million. Product breaches, if uncorrected or harmful: RMB 50,000–500,000 (art. 62).
+  Unlawful content handling:
   up to RMB 10 million and app or site shutdown (art. 69). Mitigation rules of the
   Administrative Penalty Law apply (art. 73). Civil liability (art. 76).
 - **Authority:** CAC coordinates; telecom, police and other bodies enforce (art. 9).
@@ -52,8 +53,7 @@ here are our own and unofficial. Money is in renminbi (RMB).
   **within 30 days** of grading (2007 Measures art. 15); level 3 evaluated at least yearly and
   level 4 every six months (art. 14).
 - **For a software product:** decide the level per system early; level 3 brings yearly external
-  evaluation and yearly on-site police inspection (below). Customers often ask for the filing
-  certificate.
+  evaluation and yearly on-site police inspection (below).
 - **Source:** [2007 Measures, Tibet police page](https://gat.xizang.gov.cn/bsfw_3269/bszn/wlaq/wlaqdjbh/201906/t20190611_170397.html)
   (`VERIFY:` current validity and text against the issuing ministry) ·
   [State Council 2026 legislative plan](https://www.gov.cn/gongbao/2026/issue_12746/202605/content_7069432.html)
@@ -136,8 +136,9 @@ here are our own and unofficial. Money is in renminbi (RMB).
   Sector rules apply too; report suspected crime to police.
 - **"Larger" includes (any one, annex):** personal information of 1 million or more leaked;
   important data leaked with a fairly serious threat; direct loss of RMB 5 million or more;
-  CII interrupted 10 minutes or its main function 30 minutes. 10 million records or RMB 20
-  million is "major"; 100 million or RMB 100 million is "especially major".
+  CII interrupted 10 minutes or its main function 30 minutes. Information of 10 million people
+  or a RMB 20 million loss is "major"; 100 million people or RMB 100 million is "especially
+  major".
 - **Content (art. 7):** entity and system, time, type, level, impact and actions, and for
   ransomware the amount, method and date of the demand; cause and trace leads. Facts may follow
   in stages.

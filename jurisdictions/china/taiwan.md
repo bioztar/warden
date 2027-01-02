@@ -13,8 +13,8 @@ dollars.
 - **Duties (non-government):** specific purpose and a legal basis such as law, contract,
   consent or public interest (art. 19); notice (arts. 8–9); use within the purpose, and stop
   marketing on objection (art. 20); access and correction decided within 15 and 30 days, each
-  extendable once by the same period (art. 13); notify individuals after checking a breach
-  (art. 12); appropriate security measures (art. 27); sector authorities may restrict
+  extendable once by the same period (art. 13); when a violation of the Act leads to data
+  being stolen, leaked or altered, notify individuals after checking the facts (art. 12); appropriate security measures (art. 27); sector authorities may restrict
   transfers abroad (art. 21).
 - **Penalties:** NT$50,000–500,000 for unlawful processing (art. 47); security failures
   NT$20,000–2 million, or NT$150,000–15 million for serious or uncorrected cases (art. 48);
