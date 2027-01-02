@@ -102,3 +102,21 @@ the Federal Register and US Code are the official publications. US Code sections
 | https://www.govinfo.gov/content/pkg/PLAW-119publ103/html/PLAW-119publ103.htm | Extension to 11 December 2026 |
 | https://www.govinfo.gov/content/pkg/BILLS-119hr1520enr/html/BILLS-119hr1520enr.htm | Extension to 19 March 2027 (enrolled text) |
 | https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/ | Signed 12 December 2026 |
+
+## Data transfers, foreign access and surveillance
+
+| URL | What it supports |
+|---|---|
+| https://www.ecfr.gov/current/title-28/part-202 | DOJ sensitive data rule, operative text |
+| https://www.federalregister.gov/documents/2025/01/08/2024-31486 | Final rule, effective date |
+| https://www.federalregister.gov/documents/2025/04/18/2025-06477 | Correcting amendment |
+| https://www.govinfo.gov/link/uscode/15/9901 | PADFA, and division H (foreign adversary controlled applications) |
+| https://www.govinfo.gov/link/uscode/10/4872 | Covered nations |
+| https://publications.europa.eu/resource/celex/32023D1795 | Data Privacy Framework adequacy decision |
+| https://publications.europa.eu/resource/celex/62025CN0703 | Latombe appeal notice (C/2025/6610) |
+| https://www.supremecourt.gov/docket/docketfiles/html/public/25-332.html | Trump v. Slaughter, judgment date |
+| https://www.supremecourt.gov/opinions/slipopinion/25 | Trump v. Slaughter, holding as summarised |
+| https://www.edpb.europa.eu/system/files/2026-08/edpb_letter_20260731_us_supremecourt_judgment_trump_v_slaughter_en.pdf | EDPB letter of 31 July 2026 |
+| https://www.govinfo.gov/content/pkg/BILLS-119s1353enr/html/BILLS-119s1353enr.htm | FISA Title VII conditional extension (enrolled text) |
+| https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/ | S. 1353 listed as signed |
+| https://www.intelligence.gov/ic-on-the-record-database/declassified/odni-releases-declassified-december-2026-foreign-intelligence-surveillance-court-of-review-opinion-foreign-intelligence-surveillance-court-march-2026-fisa-section-702-certification-opinion-and-related-procedures | Opinion released 21 December 2026 |
